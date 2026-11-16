@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="mk-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="mk-eyes"><path d="M95 104.6Q104.5 98 114 103Q104.5 109 95 104.6ZM145 104.6Q135.5 98 126 103Q135.5 109 145 104.6Z"/></clipPath>
+    <pattern id="mk-tweed" width="6" height="6" patternUnits="userSpaceOnUse"><path fill="none" stroke="#8a806f" stroke-width="1" d="M0 6L3 0L6 6"/></pattern>
+    <pattern id="mk-check" width="5" height="5" patternUnits="userSpaceOnUse"><path fill="none" stroke="#b4c2d4" stroke-width=".9" d="M0 .5H5M.5 0V5"/></pattern>
+  </defs>
+
+  <g clip-path="url(#mk-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- his apartment: Sierra Springs bottles lined up on the left, a picture kept level on the right. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #9ece6a) 14%, #10141a)"/>
+
+    <g>
+      <g id="mk-bottle">
+        <path fill="#bfe0ef" fill-opacity=".55" stroke="#07090b" stroke-width="2" d="M15 134V108Q15 101 19.5 98V92H24.5V98Q29 101 29 108V134Z"/>
+        <rect x="18.5" y="85" width="7" height="7" rx="1" fill="#3c7cc4" stroke="#07090b" stroke-width="1.8"/>
+        <rect x="15" y="112" width="14" height="12" fill="#f2f4f6"/>
+        <path fill="none" stroke="#3c7cc4" stroke-width="3" stroke-linecap="butt" d="M15 118H29"/>
+        <path fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.8" d="M18 104V109M18 127V131"/>
+      </g>
+      <use href="#mk-bottle" x="17"/>
+      <use href="#mk-bottle" x="34"/>
+      <use href="#mk-bottle" x="51"/>
+      <rect x="8" y="134" width="80" height="7" fill="#d9d6cc" stroke="#07090b" stroke-width="2.5"/>
+      <path fill="none" stroke="#a8a59b" stroke-width="2" d="M10 139H86"/>
+    </g>
+
+    <g>
+      <rect x="158" y="44" width="62" height="48" rx="2" fill="#3a3128" stroke="#07090b" stroke-width="3"/>
+      <rect x="165" y="51" width="48" height="34" fill="#e9e3d2" stroke="#07090b" stroke-width="2"/>
+      <path fill="#7d9bb3" d="M166 84V70L176 62L186 72L196 64L212 76V84Z"/>
+      <circle cx="202" cy="60" r="4" fill="#e7b04f"/>
+      <!-- the level on the frame, bubble dead centre -->
+      <rect x="160" y="33" width="58" height="9" rx="2" fill="#e5c23a" stroke="#07090b" stroke-width="2.5"/>
+      <rect x="182" y="34.8" width="14" height="5.4" rx="2.7" fill="#c8f0b0" stroke="#07090b" stroke-width="1.4"/>
+      <circle cx="189" cy="37.5" r="1.8" fill="#fff"/>
+      <path fill="none" stroke="#07090b" stroke-width="1" d="M185.5 35V40M192.5 35V40"/>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(120 240) scale(.93) translate(-120 -240)">
+    <!-- brown-grey sport coat, three buttons, all of them done up -->
+    <path fill="#6f6556" stroke="#090807" stroke-width="4" d="M28 248C30 210 46 193 86 183L104 175H136L154 183C194 193 210 210 212 248Z"/>
+    <path fill="#82786a" d="M40 248C42 220 54 203 78 193L68 248Z"/>
+    <path fill="#5a5246" d="M200 248C198 220 186 203 162 193L172 248Z"/>
+    <path fill="url(#mk-tweed)" fill-opacity=".55" d="M28 248C30 210 46 193 86 183L104 175H136L154 183C194 193 210 210 212 248Z"/>
+
+    <!-- neck -->
+    <path fill="#d1a27c" stroke="#090807" stroke-width="3.5" d="M104 146V182H136V146Z"/>
+    <path fill="#b5865f" d="M105.8 148Q120 170 134.2 148V164Q120 180 105.8 164Z"/>
+
+    <!-- pale shirt, buttoned to the top, no tie -->
+    <path fill="#e8edf2" stroke="#090807" stroke-width="3" d="M101 177L120 226L139 177Z"/>
+    <path fill="url(#mk-check)" d="M101 177L120 226L139 177Z"/>
+    <path fill="#c7d0da" d="M126 196L120 226L133 190Z"/>
+    <path fill="none" stroke="#9aa5b2" stroke-width="1.6" d="M121.5 192V224"/>
+    <circle cx="120" cy="190" r="2" fill="#f8fafc" stroke="#090807" stroke-width="1.4"/>
+    <circle cx="120.8" cy="208" r="2" fill="#f8fafc" stroke="#090807" stroke-width="1.4"/>
+    <path fill="#e8edf2" stroke="#090807" stroke-width="3" d="M120 186L103 173L98 186L110 198Z"/>
+    <path fill="#dde3ea" stroke="#090807" stroke-width="3" d="M120 186L137 173L142 186L130 198Z"/>
+
+    <!-- short notched lapels, closing high -->
+    <path fill="#786e5f" stroke="#090807" stroke-width="3" d="M101 174L84 200L95 204L88 212L119 228L107 196Z"/>
+    <path fill="#655c4f" stroke="#090807" stroke-width="3" d="M139 174L156 200L145 204L152 212L121 228L133 196Z"/>
+    <path fill="none" stroke="#090807" stroke-width="2.5" d="M120 228L122 248"/>
+    <circle cx="125" cy="238" r="3.2" fill="#3b342c" stroke="#090807" stroke-width="1.6"/>
+    <path fill="none" stroke="#090807" stroke-width="2.5" d="M151 216L172 212"/>
+    <path fill="none" stroke="#8c8273" stroke-width="1.6" d="M58 222L66 248M182 222L174 248"/>
+
+    <!-- ears, set out from the head -->
+    <path fill="#dcab83" stroke="#090807" stroke-width="3.5" d="M87 95Q74 92 75 106Q77 121 89 120Z"/>
+    <path fill="#c99872" stroke="#090807" stroke-width="3.5" d="M153 95Q166 92 165 106Q163 121 151 120Z"/>
+    <path fill="none" stroke="#b5865f" stroke-width="2" d="M84 100Q79 104 81 112M156 100Q161 104 159 112"/>
+
+    <!-- face: long, olive, tired -->
+    <path fill="#e2b590" stroke="#090807" stroke-width="4" d="M86 104C86 66 101 46 120 46C139 46 154 66 154 104C154 128 151 146 144 156Q133 168 120 168Q107 168 96 156C89 146 86 128 86 104Z"/>
+    <path fill="#cf9f79" d="M154 104C154 128 151 146 144 156Q133 168 120 168C135 157 145 130 145 100C145 84 140 72 133 62C147 67 154 84 154 104Z"/>
+
+    <!-- worry, worn into the forehead -->
+    <path fill="none" stroke="#bb8c68" stroke-width="2" d="M108 73Q120 69 132 73M111 79Q120 76.5 129 79"/>
+
+    <!-- short dark curls; the temples have gone back, the middle hasn't -->
+    <path fill="#1c1613" stroke="#090807" stroke-width="3" d="M89 98A7 7 0 0 1 80 91A7 7 0 0 1 77 79A7 7 0 0 1 79 66A8 8 0 0 1 86 55A8 8 0 0 1 96 46A9 9 0 0 1 108 40A9 9 0 0 1 121 37A9 9 0 0 1 134 38A9 9 0 0 1 146 43A8 8 0 0 1 156 51A8 8 0 0 1 162 63A7 7 0 0 1 164 76A7 7 0 0 1 160 89A7 7 0 0 1 152 98C151 90 150 82 148 76C147 68 146 62 141 58Q134 56 129 61Q120 70 111 61Q106 56 99 58C94 62 93 68 92 76C90 83 89 90 89 98Z"/>
+    <g fill="none" stroke="#4a3e36" stroke-width="2">
+      <path d="M84 64a4 4 0 0 1 7 -3M98 50a4 4 0 0 1 7 -2M115 44a4 4 0 0 1 7 0M131 45a4 4 0 0 1 7 1M145 51a4 4 0 0 1 5 4M155 64a4 4 0 0 1 3 5"/>
+      <path d="M81 79a3.5 3.5 0 0 1 4 -4M83 89a3 3 0 0 1 4 -2M92 57a3.5 3.5 0 0 1 5 -2M107 50a3.5 3.5 0 0 1 5 -1M123 52a3.5 3.5 0 0 1 5 0M138 55a3.5 3.5 0 0 1 4 3M156 79a3.5 3.5 0 0 1 2 4M153 89a3 3 0 0 1 2 3M116 59a3 3 0 0 1 5 0"/>
+    </g>
+
+    <!-- tired, slightly hooded eyes -->
+    <path fill="#cf9f79" d="M92 101Q104 94 116 99V104Q104 98 93 104Z"/>
+    <path fill="#c19069" d="M148 101Q136 94 124 99V104Q136 98 147 104Z"/>
+    <path fill="#fff" d="M95 104.6Q104.5 98 114 103Q104.5 109 95 104.6Z"/><path fill="#fff" d="M145 104.6Q135.5 98 126 103Q135.5 109 145 104.6Z"/>
+    <g clip-path="url(#mk-eyes)">
+      <circle cx="105" cy="103.4" r="4.7" fill="#3a271c"/><circle cx="135" cy="103.4" r="4.7" fill="#3a271c"/>
+      <circle cx="105" cy="103.4" r="2.5" fill="#090807"/><circle cx="135" cy="103.4" r="2.5" fill="#090807"/>
+      <circle cx="106.5" cy="102.2" r="1.1" fill="#fff"/><circle cx="136.5" cy="102.2" r="1.1" fill="#fff"/>
+    </g>
+    <path fill="none" stroke="#090807" stroke-width="2.6" d="M95 104.6Q104.5 98 114 103M145 104.6Q135.5 98 126 103"/>
+    <path fill="none" stroke="#090807" stroke-width="1.6" d="M95 104.6Q104.5 109 114 103M145 104.6Q135.5 109 126 103"/>
+    <path fill="none" stroke="#bb8c68" stroke-width="1.8" d="M97 111Q104 114.5 112 111.5M143 111Q136 114.5 128 111.5"/>
+
+    <!-- worried brows: the inner ends pulled up -->
+    <path fill="none" stroke="#1c1613" stroke-width="4.6" d="M92 97.5Q102 93 115 89.5M148 97.5Q138 93 125 89.5"/>
+    <path fill="none" stroke="#bb8c68" stroke-width="1.8" d="M118 92V96.5M122 92V96.5"/>
+
+    <!-- the long nose, deep lines beside it, a mouth that expects the worst -->
+    <path fill="none" stroke="#a97a5a" stroke-width="2.8" d="M123 100L126 124Q128 131 122 132Q117 133 114 129"/>
+    <path fill="none" stroke="#a97a5a" stroke-width="2.2" d="M113 125Q109 129 112 132.5"/>
+    <path fill="none" stroke="#bb8c68" stroke-width="2" d="M109 131Q102 138 103 149M133 131Q140 138 139 149"/>
+    <path fill="none" stroke="#7a4c3c" stroke-width="2.8" d="M109 147.8Q114 146 120 146.2Q126 146 131 147.8"/>
+    <path fill="none" stroke="#c49573" stroke-width="2" d="M114 153Q120 155 126 153"/>
+    <path fill="none" stroke="#c49573" stroke-width="2" d="M117.5 161Q120 163 122.5 161"/>
+    </g>
+
+    <!-- a box of wipes, one already pulled up and waiting -->
+    <g transform="translate(-8 -6)">
+      <path fill="#c9e3ec" stroke="#07090b" stroke-width="3.5" d="M160 208L170 196H226V244H160Z"/>
+      <path fill="#e6f3f7" stroke="#07090b" stroke-width="3" d="M160 208L170 196H232L222 208Z"/>
+      <rect x="160" y="208" width="62" height="40" fill="#d7ebf1" stroke="#07090b" stroke-width="3.5"/>
+      <rect x="160" y="216" width="62" height="12" fill="#3c7cc4"/>
+      <text x="191" y="225.6" text-anchor="middle" font-family="sans-serif" font-size="9" font-weight="800" fill="#fff" letter-spacing=".8">WIPES</text>
+      <path fill="#a9c8d4" d="M182 202A13 3 0 1 0 208 202A13 3 0 1 0 182 202Z"/>
+      <path fill="#fbfdff" stroke="#07090b" stroke-width="2.5" d="M183 202Q181 192 187 186Q190 191 194 183Q199 177 204 184Q208 192 206 202Z"/>
+      <path fill="none" stroke="#c7d6de" stroke-width="1.6" d="M196 197Q196 190 199 186"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #9ece6a)"/>
+</svg>

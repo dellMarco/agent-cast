@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="sg-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="sg-eyes"><path d="M96 103Q105 98 113.5 102.5Q105 106 96 103ZM144 103Q135 98 126.5 102.5Q135 106 144 103Z"/></clipPath>
+    <clipPath id="sg-suit"><path d="M26 252C28 208 44 192 86 182L104 174H136L154 182C196 192 212 208 214 252Z"/></clipPath>
+    <clipPath id="sg-tie"><path d="M114 196H126L130 236L120 246L110 236Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#sg-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- the strip-mall office in Albuquerque: the inflatable Liberty out the window, his own ad and the American Samoa diploma on the wall. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #ad8ee6) 16%, #15111a)"/>
+
+    <g>
+      <rect x="14" y="26" width="70" height="128" rx="3" fill="#8ec5e8" stroke="#0a080c" stroke-width="3"/>
+      <rect x="15.5" y="27.5" width="67" height="34" fill="#6fb0dc"/>
+      <path fill="#d6a46a" d="M15.5 132L34 124L52 128L70 120L82.5 126V152.5H15.5Z"/>
+      <path fill="#b9824d" d="M15.5 142L42 138L82.5 144V152.5H15.5Z"/>
+      <!-- Lady Liberty, inflated: robe, crown, torch arm up -->
+      <path fill="#4fa58a" stroke="#0a080c" stroke-width="2.5" d="M33 106L28 70H36L41 104Z"/>
+      <path fill="#3d8a72" stroke="#0a080c" stroke-width="2.5" d="M26 70H38L36 64H28Z"/>
+      <path fill="#ff8a3c" stroke="#0a080c" stroke-width="2" d="M32 64Q24 56 32 46Q40 56 32 64Z"/>
+      <path fill="#ffd36b" d="M32 61Q28 56 32 51Q36 56 32 61Z"/>
+      <path fill="#4fa58a" stroke="#0a080c" stroke-width="2.5" d="M32 152C32 126 36 108 50 104C64 108 68 126 68 152Z"/>
+      <path fill="#7fcdb0" d="M36 150C36 128 40 114 48 108C42 116 41 132 42 150Z"/>
+      <path fill="#3d8a72" d="M64 150C64 128 60 114 54 109C58 120 59 134 58 150Z"/>
+      <path fill="none" stroke="#3d8a72" stroke-width="2" d="M44 122L46 150M54 120L55 150"/>
+      <g fill="#4fa58a" stroke="#0a080c" stroke-width="2">
+        <path d="M41 86L35 80L44 84Z"/><path d="M44 83L42 74L48 82Z"/><path d="M49 82L50 72L53 82Z"/>
+        <path d="M54 83L58 74L57 84Z"/><path d="M57 86L64 81L59 88Z"/>
+      </g>
+      <circle cx="50" cy="94" r="10" fill="#4fa58a" stroke="#0a080c" stroke-width="2.5"/>
+      <path fill="#3d8a72" stroke="#0a080c" stroke-width="2" d="M40 89Q50 82 60 89L59 92Q50 86 41 92Z"/>
+      <path fill="none" stroke="#2c6b58" stroke-width="1.6" d="M46 96h1.5M52.5 96h1.5M47.5 100.5Q50 102 52.5 100.5"/>
+    </g>
+
+    <g>
+      <rect x="158" y="34" width="66" height="64" rx="2" fill="#f6e7a8" stroke="#0a080c" stroke-width="3"/>
+      <rect x="158" y="34" width="66" height="14" fill="#c8453b" stroke="#0a080c" stroke-width="3"/>
+      <text x="191" y="44.8" text-anchor="middle" font-family="Impact, 'Arial Narrow', sans-serif" font-size="10" font-weight="700" fill="#fff" textLength="54" lengthAdjust="spacingAndGlyphs">BETTER CALL</text>
+      <text x="191" y="74" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#c8453b" stroke="#0a080c" stroke-width=".8" textLength="52" lengthAdjust="spacingAndGlyphs">Saul!</text>
+      <path fill="none" stroke="#2d4f8a" stroke-width="2.4" d="M168 81H214"/>
+      <text x="191" y="92" text-anchor="middle" font-family="monospace" font-size="7.5" font-weight="700" fill="#2d4f8a" textLength="52" lengthAdjust="spacingAndGlyphs">505-503-4455</text>
+    </g>
+
+    <g>
+      <rect x="160" y="108" width="60" height="44" fill="#6b4a2c" stroke="#0a080c" stroke-width="3"/>
+      <rect x="165" y="113" width="50" height="34" fill="#efe6d0"/>
+      <text x="190" y="123" text-anchor="middle" font-family="Georgia, serif" font-size="5.6" font-weight="700" fill="#3b3226" textLength="44" lengthAdjust="spacingAndGlyphs">AMERICAN SAMOA</text>
+      <path fill="none" stroke="#9a8f7c" stroke-width="1.4" d="M172 129H208M176 134H204"/>
+      <circle cx="205" cy="141" r="4" fill="#c8453b" stroke="#8a2b24" stroke-width="1"/>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(120 240) scale(.93) translate(-120 -240)">
+    <!-- the pale suit, a showman's -->
+    <path fill="#b9c4cf" stroke="#0a080c" stroke-width="4" d="M26 252C28 208 44 192 86 182L104 174H136L154 182C196 192 212 208 214 252Z"/>
+    <path fill="#d3dce4" d="M38 252C40 222 52 204 78 193L68 252Z"/>
+    <path fill="#99a6b3" d="M202 252C200 222 188 204 162 193L172 252Z"/>
+
+    <!-- a faint glen check, with a blue overcheck -->
+    <g clip-path="url(#sg-suit)" fill="none" stroke="#a2aebb" stroke-width="1" stroke-opacity=".6">
+      <path d="M48 180V252M66 180V252M174 180V252M192 180V252M20 206H220M20 226H220"/>
+    </g>
+    <path fill="none" stroke="#7fa6cf" stroke-width="1" stroke-opacity=".7" d="M57 200V252M183 200V252M40 216H90M150 216H200"/>
+
+    <!-- neck -->
+    <path fill="#dcae92" stroke="#0a080c" stroke-width="3.5" d="M103 148V184H137V148Z"/>
+    <path fill="#c99a7d" d="M104.8 150Q120 172 135.2 150V164Q120 182 104.8 164Z"/>
+
+    <!-- teal shirt; a wide royal-blue tie, paisley in pink and gold, and a fat knot -->
+    <path fill="#22a2a6" stroke="#0a080c" stroke-width="3" d="M98 176L120 252L142 176Z"/>
+    <path fill="#1a8085" d="M127 196L120 252L136 196Z"/>
+    <path fill="#3d47a8" d="M114 196H126L130 236L120 246L110 236Z"/>
+    <g clip-path="url(#sg-tie)">
+      <g fill="#e0629f"><path d="M116 204q4-3 5 1q-2 4-5-1Z"/><path d="M121 218q4-3 5 1q-2 4-5-1Z"/><path d="M114 230q4-3 5 1q-2 4-5-1Z"/></g>
+      <g fill="#f0c040"><circle cx="123" cy="207" r="1.6"/><circle cx="117" cy="214" r="1.6"/><circle cx="124" cy="227" r="1.6"/><circle cx="119" cy="238" r="1.6"/></g>
+    </g>
+    <path fill="none" stroke="#0a080c" stroke-width="2.5" d="M114 196H126L130 236L120 246L110 236Z"/>
+    <path fill="#4a55bc" stroke="#0a080c" stroke-width="2.5" d="M110 182H130L126 198H114Z"/>
+    <circle cx="120" cy="189" r="1.6" fill="#f0c040"/><path fill="#e0629f" d="M114 186q3-2 4 1q-2 3-4-1Z"/>
+    <path fill="#22a2a6" stroke="#0a080c" stroke-width="3" d="M120 186L102 172L94 188L109 200Z"/>
+    <path fill="#22a2a6" stroke="#0a080c" stroke-width="3" d="M120 186L138 172L146 188L131 200Z"/>
+
+    <!-- wide notched lapels -->
+    <path fill="#c7d1da" stroke="#0a080c" stroke-width="3" d="M98 172L78 202L92 207L80 218L114 252H120L106 198Z"/>
+    <path fill="#aeb9c5" stroke="#0a080c" stroke-width="3" d="M142 172L162 202L148 207L160 218L126 252H120L134 198Z"/>
+
+    <!-- a magenta pocket square, puffed -->
+    <path fill="#d63f98" stroke="#0a080c" stroke-width="2" d="M159 212Q160 202 166 205Q169 199 173 205Q179 203 177 211Z"/>
+    <path fill="none" stroke="#a82c75" stroke-width="1.6" d="M166 206L167 210"/>
+    <path fill="none" stroke="#0a080c" stroke-width="3" d="M156 214L180 210"/>
+
+    <!-- ears that stand out a little -->
+    <path fill="#ecbfa2" stroke="#0a080c" stroke-width="3.5" d="M88 96Q73 92 74 107Q76 122 89 121Z"/>
+    <path fill="#dcae92" stroke="#0a080c" stroke-width="3.5" d="M152 96Q167 92 166 107Q164 122 151 121Z"/>
+    <path fill="none" stroke="#c99a7d" stroke-width="2" d="M84 101Q79 104 80 110M156 101Q161 104 160 110"/>
+
+    <!-- face: long, with a long chin and a lot of forehead -->
+    <path fill="#f0c8ac" stroke="#0a080c" stroke-width="4" d="M87 102C87 66 101 51 120 51C139 51 153 66 153 102C153 128 150 146 142 157Q132 169 120 169Q108 169 98 157C90 146 87 128 87 102Z"/>
+    <path fill="#e0b396" d="M153 102C153 128 150 146 142 157Q132 169 120 169C135 157 144 130 144 100C144 84 139 70 132 61C146 66 153 82 153 102Z"/>
+    <path fill="none" stroke="#e0b396" stroke-width="1.8" d="M108 72Q121 68.5 134 72M110 78Q121 75 132 78"/>
+
+    <!-- combed over from a high part on his right: the temple on that side bare, the swoop sweeping down across to cover his left temple -->
+    <path fill="#7a5238" stroke="#0a080c" stroke-width="3" d="M87 104C84 96 83 86 85 76C88 62 98 52 112 48C128 44 146 48 154 58C160 66 161 80 159 92C158 100 157 106 155 112C153 104 152 96 150 90C142 80 128 66 112 60C107 58 104 57 101 58C98 64 95 72 93 78C90 86 88 95 87 104Z"/>
+    <path fill="#5a3b27" d="M150 90C152 96 153 104 155 112C157 106 158 100 159 92C160 84 158 76 156 72C154 80 152 86 150 90Z"/>
+    <path fill="#5a3b27" d="M87 104C84 96 83 86 85 76C88 78 91 78 93 78C90 86 88 95 87 104Z"/>
+    <path fill="none" stroke="#3e2819" stroke-width="2.2" d="M101 58C101 54 103 50 106 48"/>
+    <path fill="none" stroke="#a5764f" stroke-width="2.4" d="M108 53C124 50 142 56 152 68M112 49C126 46 140 49 148 55"/>
+    <path fill="none" stroke="#5a3b27" stroke-width="2" d="M114 60C128 62 142 72 151 84"/>
+    <path fill="none" stroke="#a5764f" stroke-width="1.8" d="M150 90Q147 84 142 80"/>
+
+    <!-- straight heavy brows lifted for the pitch, eyes crinkled -->
+    <path fill="none" stroke="#5a3b27" stroke-width="4.2" d="M93 91Q103 86.5 115 90M125 90Q137 86.5 147 91"/>
+    <path fill="#fff" d="M96 103Q105 98 113.5 102.5Q105 106 96 103Z"/><path fill="#fff" d="M144 103Q135 98 126.5 102.5Q135 106 144 103Z"/>
+    <g clip-path="url(#sg-eyes)">
+      <circle cx="105" cy="102" r="4.3" fill="#6b8293"/><circle cx="135" cy="102" r="4.3" fill="#6b8293"/>
+      <circle cx="105" cy="102" r="2.3" fill="#0a080c"/><circle cx="135" cy="102" r="2.3" fill="#0a080c"/>
+      <circle cx="106.4" cy="100.8" r="1.1" fill="#fff"/><circle cx="136.4" cy="100.8" r="1.1" fill="#fff"/>
+    </g>
+    <path fill="none" stroke="#0a080c" stroke-width="2.6" d="M96 103Q105 98 113.5 102.5M144 103Q135 98 126.5 102.5"/>
+    <path fill="none" stroke="#0a080c" stroke-width="1.6" d="M96 103Q105 106 113.5 102.5M144 103Q135 106 126.5 102.5"/>
+    <path fill="none" stroke="#d2a285" stroke-width="1.8" d="M98 109Q105 111.5 112 109M128 109Q135 111.5 142 109M93 101L88 98.5M93 104.5L88 105.5M147 101L152 98.5M147 104.5L152 105.5"/>
+
+    <!-- the long nose, the deep lines either side, and the grin that sells it -->
+    <path fill="none" stroke="#c5937a" stroke-width="2.8" d="M123 98L127 121Q130 128 124 130Q119 131.5 115 128"/>
+    <path fill="none" stroke="#c99a7d" stroke-width="2.2" d="M108 127Q100 133 100 143M132 127Q140 133 140 143"/>
+    <path fill="#7a2e2a" stroke="#0a080c" stroke-width="2.6" d="M103 139Q120 145 137 139Q134 156 120 157Q106 156 103 139Z"/>
+    <path fill="#fff" d="M105.5 140.8Q120 146 134.5 140.8L133.3 146Q120 150 106.7 146Z"/>
+    <path fill="#c4605a" d="M110 152Q120 149 130 152Q126 156 120 156Q114 156 110 152Z"/>
+    <path fill="none" stroke="#0a080c" stroke-width="2.6" d="M103 139Q120 145 137 139Q134 156 120 157Q106 156 103 139Z"/>
+    <path fill="none" stroke="#d2a285" stroke-width="2" d="M114 162Q120 164 126 162"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #ad8ee6)"/>
+</svg>

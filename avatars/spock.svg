@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="sp-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="sp-eyes"><path d="M96 106Q105 100 114 105Q105 110.5 96 106ZM144 106Q135 100 126 105Q135 110.5 144 106Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#sp-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- the bridge: the science station with a diff on it, the main viewer, the ship's number. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #e0af68) 13%, #10131b)"/>
+
+    <g>
+      <rect x="14" y="36" width="66" height="104" rx="5" fill="#232833" stroke="#07090d" stroke-width="3"/>
+      <rect x="21" y="43" width="52" height="48" rx="2" fill="#070b12" stroke="#07090d" stroke-width="2"/>
+      <g fill="none" stroke-width="3.4">
+        <path stroke="#7e8796" d="M26 51h24"/>
+        <path stroke="#ff6b5e" d="M26 59h34"/>
+        <path stroke="#ff6b5e" d="M26 66h20"/>
+        <path stroke="#7ee787" d="M26 73h38"/>
+        <path stroke="#7e8796" d="M26 81h18"/>
+      </g>
+      <g stroke="#07090d" stroke-width="1.4">
+        <rect x="22" y="98" width="9" height="7" fill="#ff6b5e"/><rect x="33" y="98" width="9" height="7" fill="#e6c34f"/>
+        <rect x="44" y="98" width="9" height="7" fill="#5fa8e6"/><rect x="55" y="98" width="9" height="7" fill="#7ee787"/>
+        <rect x="22" y="108" width="9" height="7" fill="#5fa8e6"/><rect x="33" y="108" width="9" height="7" fill="#ff6b5e"/>
+        <rect x="44" y="108" width="9" height="7" fill="#7ee787"/><rect x="55" y="108" width="9" height="7" fill="#e6c34f"/>
+        <rect x="22" y="118" width="9" height="7" fill="#e6c34f"/><rect x="33" y="118" width="9" height="7" fill="#7ee787"/>
+        <rect x="44" y="118" width="9" height="7" fill="#ff6b5e"/><rect x="55" y="118" width="9" height="7" fill="#5fa8e6"/>
+      </g>
+    </g>
+
+    <g>
+      <rect x="158" y="34" width="68" height="76" rx="5" fill="#04060c" stroke="#3a404d" stroke-width="4"/>
+      <circle cx="202" cy="58" r="12" fill="#b0674a"/>
+      <path fill="none" stroke="#d8cdb6" stroke-width="2.4" d="M185 66Q202 56 219 48"/>
+      <g fill="#e8ecf4">
+        <circle cx="170" cy="46" r="1.3"/><circle cx="178" cy="62" r="1"/><circle cx="168" cy="82" r="1.3"/>
+        <circle cx="186" cy="92" r="1"/><circle cx="202" cy="84" r="1.4"/><circle cx="216" cy="94" r="1"/>
+        <circle cx="184" cy="44" r="1"/><circle cx="218" cy="74" r="1.2"/>
+      </g>
+      <rect x="158" y="118" width="68" height="20" rx="2" fill="#e8e4d4" stroke="#07090d" stroke-width="2.5"/>
+      <text x="192" y="133" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700" fill="#15171c">NCC-1701</text>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(0 -10) translate(120 240) scale(.93) translate(-120 -240)">
+      <!-- science blue tunic with raglan seams -->
+      <path fill="#3f6fa8" stroke="#07090d" stroke-width="4" d="M28 275V248C30 208 52 190 92 180H148C188 190 210 208 212 248V275Z"/>
+      <path fill="#5285c0" d="M40 275V248C42 220 56 202 80 192L66 275Z"/>
+      <path fill="#33598a" d="M200 275V248C198 220 184 202 160 192L174 275Z"/>
+      <path fill="none" stroke="#2b4c76" stroke-width="2.5" d="M96 190Q72 208 60 246L55 275M144 190Q168 208 180 246L185 275"/>
+
+      <!-- tricorder strap -->
+      <path fill="#15171c" stroke="#07090d" stroke-width="2" d="M72 192L84 187L132 275H120Z"/>
+
+      <!-- gold delta -->
+      <path fill="#e6c34f" stroke="#07090d" stroke-width="2.5" d="M154 206Q161 218 165 236Q159 229 154 227Q149 229 143 236Q147 218 154 206Z"/>
+      <circle cx="154" cy="220" r="2.6" fill="#f7f4e8" stroke="#07090d" stroke-width="1.3"/>
+
+      <!-- neck rising out of the black ribbed collar -->
+      <path fill="#d6bb90" stroke="#07090d" stroke-width="3.5" d="M104 148V186H136V148Z"/>
+      <path fill="#b89c72" d="M105.8 150Q120 170 134.2 150V166Q120 182 105.8 166Z"/>
+      <path fill="#15171c" stroke="#07090d" stroke-width="3" d="M98 174Q120 186 142 174L147 190Q120 206 93 190Z"/>
+      <path fill="none" stroke="#33363f" stroke-width="1.8" d="M100 180Q120 192 140 180M97 186Q120 199 143 186"/>
+
+      <!-- pointed ears -->
+      <path fill="#e2c79c" stroke="#07090d" stroke-width="3.5" d="M90 114Q81 114 80 103Q78 92 77 79Q85 84 91 94Z"/>
+      <path fill="#d6bb90" stroke="#07090d" stroke-width="3.5" d="M150 114Q159 114 160 103Q162 92 163 79Q155 84 149 94Z"/>
+      <path fill="none" stroke="#b89c72" stroke-width="2" d="M87 107Q83 100 83 92M153 107Q157 100 157 92"/>
+
+      <!-- long face, slightly sallow, hollow under the cheekbones -->
+      <path fill="#e6cca4" stroke="#07090d" stroke-width="4" d="M88 102C88 74 102 60 120 60C138 60 152 74 152 102C152 124 146 146 134 158Q127 165 120 165Q113 165 106 158C94 146 88 124 88 102Z"/>
+      <path fill="#d6bb90" d="M152 102C152 124 146 146 134 158Q127 165 120 165C134 154 144 130 144 100C144 86 139 76 132 68C146 72 152 86 152 102Z"/>
+      <path fill="#dcc299" d="M96 126Q99 138 106 146Q99 142 94 133Z"/>
+      <path fill="#c4a97e" d="M144 124Q141 138 133 148Q141 144 147 132Z"/>
+
+      <!-- the bowl cut: wider than the head, a fringe cut straight across, ending at the temples -->
+      <path fill="#12121a" stroke="#07090d" stroke-width="3" d="M88 97C84 92 84 90 84 88C84 64 98 48 120 48C142 48 156 64 156 88C156 90 156 92 152 97C150 92 147 86 143 83Q141 81 137 81H103Q99 81 97 83C93 86 90 92 88 97Z"/>
+      <path fill="none" stroke="#3d3d4d" stroke-width="2.6" d="M97 70Q120 54 143 70"/>
+      <path fill="none" stroke="#2c2c38" stroke-width="2" d="M92 82Q98 76 104 73M148 82Q142 76 136 73"/>
+
+      <!-- eyes under brows that sweep up at the ends, symmetrical, curving at the ends -->
+      <path fill="#fff" d="M96 106Q105 100 114 105Q105 110.5 96 106Z"/>
+      <path fill="#fff" d="M144 106Q135 100 126 105Q135 110.5 144 106Z"/>
+      <g clip-path="url(#sp-eyes)">
+        <circle cx="105.5" cy="104.4" r="4.5" fill="#3a2a22"/><circle cx="134.5" cy="104.4" r="4.5" fill="#3a2a22"/>
+        <circle cx="105.5" cy="104.4" r="2.4" fill="#07090d"/><circle cx="134.5" cy="104.4" r="2.4" fill="#07090d"/>
+        <circle cx="107" cy="103.2" r="1.1" fill="#fff"/><circle cx="136" cy="103.2" r="1.1" fill="#fff"/>
+      </g>
+      <path fill="none" stroke="#07090d" stroke-width="2.5" d="M96 106Q105 100 114 105M144 106Q135 100 126 105"/>
+      <path fill="none" stroke="#07090d" stroke-width="1.5" d="M96 106Q105 110.5 114 105M144 106Q135 110.5 126 105"/>
+      <path fill="none" stroke="#d6bb90" stroke-width="1.4" d="M100 113Q105 114.5 110 113M130 113Q135 114.5 140 113"/>
+      <path fill="#12121a" d="M115.5 98.5L114 95.5C107 93.5 101 89.5 97 87Q93.5 85 90 86.2Q93.5 87 96.5 89.5C102 94 109 97 115.5 98.5Z"/>
+      <path fill="#12121a" d="M124.5 98.5L126 95.5C133 93.5 139 89.5 143 87Q146.5 85 150 86.2Q146.5 87 143.5 89.5C138 94 131 97 124.5 98.5Z"/>
+
+      <!-- long nose, and a mouth that has nothing to add -->
+      <path fill="none" stroke="#a98e68" stroke-width="2.8" d="M122 103L125 124Q126 130 121 131Q117 132 114 129"/>
+            <path fill="none" stroke="#7f5f4c" stroke-width="2.6" d="M109 145Q120 144 131 145"/>
+      <path fill="none" stroke="#c9ad82" stroke-width="2" d="M114 151Q120 153 126 151"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #e0af68)"/>
+</svg>

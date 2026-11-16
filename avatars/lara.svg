@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="lc-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="lc-eyes"><path d="M94 102.4Q104 93.4 116 102.6Q105 109.6 94 102.4ZM146 102.4Q136 93.4 124 102.6Q135 109.6 146 102.4Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#lc-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- a ruined tomb: carved blocks on the left, a broken pillar on the right, daylight through a crack in the roof. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #449dab) 15%, #12161a)"/>
+
+    <!-- carved wall: three courses of blocks, glyphs cut into them -->
+    <g stroke="#0a0907" stroke-width="3">
+      <rect x="4" y="24" width="44" height="40" fill="#857a63"/>
+      <rect x="48" y="24" width="34" height="40" fill="#7a6f59"/>
+      <rect x="4" y="64" width="30" height="44" fill="#7a6f59"/>
+      <rect x="34" y="64" width="48" height="44" fill="#857a63"/>
+      <rect x="4" y="108" width="50" height="40" fill="#857a63"/>
+      <path fill="#7a6f59" d="M54 108H82V136L74 148H54Z"/>
+    </g>
+    <path fill="#5f5645" d="M6 60H46V62H6ZM50 60H80V62H50ZM36 104H80V106H36ZM6 104H32V106H6Z"/>
+    <g fill="none" stroke="#3b342a" stroke-width="2.2">
+      <!-- an eye, a sun, a bird, a spiral -->
+      <path d="M14 44Q26 34 38 44Q26 54 14 44Z"/><circle cx="26" cy="44" r="3.2"/>
+      <circle cx="58" cy="86" r="7"/><path d="M58 74V70M58 98V102M46 86H42M70 86H74M50 78L47 75M66 78L69 75M50 94L47 97M66 94L69 97"/>
+      <path d="M14 76L20 82L28 80L24 88L30 96M20 82L16 90"/>
+      <path d="M28 128A4 4 0 1 1 32 124A7 7 0 1 1 22 130A10 10 0 1 1 38 120"/>
+      <path d="M58 36V52M66 36V52M58 44H66"/>
+    </g>
+    <path fill="none" stroke="#a3977c" stroke-width="2" d="M7 27H44M51 27H79M37 67H79"/>
+    <!-- rubble at its foot -->
+    <path fill="#6b614e" stroke="#0a0907" stroke-width="3" d="M2 160L10 148H30L40 156L36 166H2Z"/>
+
+    <!-- the broken pillar -->
+    <g stroke="#0a0907" stroke-width="3">
+      <path fill="#7a6f59" d="M170 238V48L178 40L186 46L194 36L204 44L212 40L220 50V238Z"/>
+      <rect x="164" y="90" width="62" height="12" fill="#857a63"/>
+    </g>
+    <path fill="#5f5645" d="M206 104H218V236H206Z"/>
+    <path fill="none" stroke="#a3977c" stroke-width="2" d="M175 104V236M167 93H222"/>
+    <g fill="none" stroke="#3b342a" stroke-width="2.2">
+      <path d="M182 58H202M186 58V76M198 58V76M182 76H202"/>
+      <circle cx="192" cy="122" r="6"/><path d="M192 116V108M184 136Q192 142 200 136"/>
+      <path d="M182 156L192 150L202 156L192 164Z"/>
+      <path d="M184 178H200M192 178V196M186 190H198"/>
+    </g>
+
+    <!-- daylight through the roof, falling across the room -->
+    <path fill="#f4e2a6" fill-opacity=".2" d="M132 8H168L118 240H40Z"/>
+    <path fill="#f4e2a6" fill-opacity=".16" d="M142 8H160L102 240H66Z"/>
+    <g fill="#f8ecc0" fill-opacity=".7">
+      <circle cx="140" cy="40" r="1.4"/><circle cx="128" cy="64" r="1.1"/><circle cx="62" cy="186" r="1.3"/><circle cx="150" cy="22" r="1"/>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(120 240) scale(.93) translate(-120 -240)">
+
+      <!-- bare shoulders and arms -->
+      <path fill="#e7b998" stroke="#0a0907" stroke-width="4" d="M40 275V240C44 206 64 192 96 186L108 178H132L144 186C176 192 196 206 200 240V275Z"/>
+      <path fill="#d39f7f" d="M190 275V240C186 216 172 202 156 196C168 206 174 222 176 240V275Z"/>
+
+      <!-- teal tank top: a scoop neck, broad straps -->
+      <path fill="#3f9b95" stroke="#0a0907" stroke-width="3.5" d="M64 275C64 250 70 226 78 210C80 200 82 194 84 190L100 186C100 204 108 220 120 220C132 220 140 204 140 186L156 190C158 194 160 200 162 210C170 226 176 250 176 275Z"/>
+      <path fill="#2e7c77" d="M176 275C176 250 170 226 162 210C160 200 158 194 156 190L150 189C154 214 160 240 160 275Z"/>
+      <path fill="none" stroke="#2e7c77" stroke-width="1.4" d="M106 228V275M113 230V275M127 230V275M134 228V275M141 222V275"/>
+      <path fill="none" stroke="#2e7c77" stroke-width="2" d="M96.6 189C97.4 208 107 224.6 120 224.6C133 224.6 142.6 208 143.4 189"/>
+
+      <!-- backpack straps over both shoulders, brass buckles -->
+      <path fill="#7a4a26" stroke="#0a0907" stroke-width="3" d="M98 185L84 189C80 214 80 246 80 275H96C94 246 94 214 98 185Z"/>
+      <path fill="none" stroke="#9a6438" stroke-width="2" d="M88 192C86 214 85 244 86 272"/>
+      <rect x="77" y="222" width="22" height="12" rx="2" fill="none" stroke="#0a0907" stroke-width="5"/>
+      <rect x="77" y="222" width="22" height="12" rx="2" fill="none" stroke="#d9a83f" stroke-width="2.6"/>
+      <path fill="#7a4a26" stroke="#0a0907" stroke-width="3" d="M142 185L156 189C160 214 160 246 160 275H144C146 246 146 214 142 185Z"/>
+      <path fill="none" stroke="#9a6438" stroke-width="2" d="M146 190C149 214 150 244 149 272"/>
+      <rect x="141" y="222" width="22" height="12" rx="2" fill="none" stroke="#0a0907" stroke-width="5"/>
+      <rect x="141" y="222" width="22" height="12" rx="2" fill="none" stroke="#d9a83f" stroke-width="2.6"/>
+
+      <!-- the braid, brought forward over the right shoulder, tied off near the end -->
+      <path fill="#4a2c1b" stroke="#0a0907" stroke-width="3" d="M79.5 221.6L75.5 234.6L81.5 230.6L84.5 236.6L87.5 230.6L92.5 233.6L88.5 221.6Z"/>
+      <g fill="#4a2c1b" stroke="#0a0907" stroke-width="2.4">
+        <path d="M88.0 145.5Q98.8 143.0 100.2 155.5Q88.9 153.0 88.0 145.5Z"/>
+        <path d="M104.3 152.9Q93.8 150.4 92.5 162.9Q103.4 160.4 104.3 152.9Z"/>
+        <path d="M85.7 160.3Q95.8 157.8 97.1 170.3Q86.5 167.8 85.7 160.3Z"/>
+        <path d="M100.8 167.7Q91.0 165.2 89.8 177.7Q100.0 175.2 100.8 167.7Z"/>
+        <path d="M83.4 175.1Q92.8 172.6 94.0 185.1Q84.2 182.6 83.4 175.1Z"/>
+        <path d="M97.3 182.5Q88.3 180.0 87.1 192.5Q96.6 190.0 97.3 182.5Z"/>
+        <path d="M81.1 189.9Q89.8 187.4 90.9 199.9Q81.8 197.4 81.1 189.9Z"/>
+        <path d="M93.9 197.3Q85.5 194.8 84.4 207.3Q93.2 204.8 93.9 197.3Z"/>
+        <path d="M78.8 204.7Q86.8 202.2 87.8 214.7Q79.4 212.2 78.8 204.7Z"/>
+        <path d="M90.4 212.1Q82.7 209.6 81.8 222.1Q89.8 219.6 90.4 212.1Z"/>
+      </g>
+      <path fill="none" stroke="#7a4c30" stroke-width="1.8" d="M91.6 147.0Q96.1 147.5 97.9 151.0M100.8 154.4Q96.4 154.9 94.7 158.4M89.1 161.8Q93.3 162.3 95.0 165.8M97.5 169.2Q93.5 169.7 91.9 173.2M86.5 176.6Q90.4 177.1 92.0 180.6M94.3 184.0Q90.5 184.5 89.0 188.0M84.0 191.4Q87.6 191.9 89.1 195.4M91.1 198.8Q87.6 199.3 86.2 202.8M81.4 206.2Q84.8 206.7 86.1 210.2M87.8 213.6Q84.6 214.1 83.4 217.6"/>
+      <rect x="78.0" y="219.6" width="12" height="4.6" rx="1.6" fill="#2e1a10" stroke="#0a0907" stroke-width="2" transform="rotate(-8 83.5 222.6)"/>
+
+      <!-- neck -->
+      <!-- bare skin: only the sides of the neck get a line, so it runs into the chest -->
+      <path fill="#e7b998" d="M108 146V192Q120 198 132 192V146Z"/>
+      <path fill="none" stroke="#0a0907" stroke-width="3.5" d="M108 146V184Q107 188 104 190M132 146V184Q133 188 136 190"/>
+      <path fill="#d39f7f" d="M109.8 148Q120 168 130.2 148V162Q120 176 109.8 162Z"/>
+      <path fill="none" stroke="#d39f7f" stroke-width="2" d="M103 197Q109 200.5 114 199.5M137 197Q131 200.5 126 199.5"/>
+
+      <!-- ears, the hair pulled back clear of them -->
+      <path fill="#e7b998" stroke="#0a0907" stroke-width="3.5" d="M90 98Q80 96 81 108Q83 120 91 119Z"/>
+      <path fill="#d39f7f" stroke="#0a0907" stroke-width="3.5" d="M150 98Q160 96 159 108Q157 120 149 119Z"/>
+
+      <!-- face: an oval, high cheekbones, a firm chin -->
+      <path fill="#f0c8a8" stroke="#0a0907" stroke-width="4" d="M88 102C88 74 102 60 120 60C138 60 152 74 152 102C152 122 147 139 136 151Q128 159 120 159Q112 159 104 151C93 139 88 122 88 102Z"/>
+      <path fill="#e3b493" d="M152 102C152 122 147 139 136 151Q128 159 120 159C134 149 144 128 144 100C144 86 139 76 132 68C145 72 152 86 152 102Z"/>
+
+      <path fill="#e3b493" d="M91 116Q95 132 105 142Q96 138 91 128Z"/>
+
+      <!-- dark-brown hair, centre-parted and pulled back tight -->
+      <path fill="#4a2c1b" stroke="#0a0907" stroke-width="3.5" d="M87 106C84 74 98 50 120 50C142 50 156 74 153 106C151 96 148 86 143 79C136 71 127 67 120 67C113 67 104 71 97 79C92 86 89 96 87 106Z"/>
+      <path fill="none" stroke="#2e1a10" stroke-width="2.2" d="M120 52V66M115 68C104 64 94 70 90 86M125 68C136 64 146 70 150 86M112 58C102 58 94 66 91 76M128 58C138 58 146 66 149 76"/>
+      <path fill="none" stroke="#7a4c30" stroke-width="2.6" d="M116 55C106 54 96 60 92 70M124 55C134 54 144 60 148 70"/>
+
+      <!-- the loose strands that always come free at the temples -->
+      <path fill="none" stroke="#0a0907" stroke-width="5" d="M93 82C86 96 84 110 87 124C89 134 88 142 85 150M147 82C154 96 156 110 153 124C151 134 152 142 155 150"/>
+      <path fill="none" stroke="#4a2c1b" stroke-width="2.6" d="M93 82C86 96 84 110 87 124C89 134 88 142 85 150M147 82C154 96 156 110 153 124C151 134 152 142 155 150"/>
+
+      <!-- brown eyes, heavily lined, the brows set straight -->
+      <path fill="#d9a585" d="M93 101Q104 89.6 118 99Q104 92.6 93 101Z"/>
+      <path fill="#cd9878" d="M147 101Q136 89.6 122 99Q136 92.6 147 101Z"/>
+      <path fill="#fff" d="M94 102.4Q104 93.4 116 102.6Q105 109.6 94 102.4Z"/>
+      <path fill="#fff" d="M146 102.4Q136 93.4 124 102.6Q135 109.6 146 102.4Z"/>
+      <g clip-path="url(#lc-eyes)">
+        <circle cx="105" cy="102.2" r="5.2" fill="#5b3a22"/><circle cx="135" cy="102.2" r="5.2" fill="#5b3a22"/>
+        <circle cx="105" cy="102.2" r="2.6" fill="#0a0907"/><circle cx="135" cy="102.2" r="2.6" fill="#0a0907"/>
+        <circle cx="106.7" cy="100.6" r="1.2" fill="#fff"/><circle cx="136.7" cy="100.6" r="1.2" fill="#fff"/>
+      </g>
+      <path fill="none" stroke="#0a0907" stroke-width="3.2" d="M89.4 98.6L94 102.4Q104 93.4 116 102.6M150.6 98.6L146 102.4Q136 93.4 124 102.6"/>
+      <path fill="none" stroke="#0a0907" stroke-width="1.8" d="M94 102.4Q105 109.6 116 102.6M146 102.4Q135 109.6 124 102.6"/>
+      <path fill="none" stroke="#2e1a10" stroke-width="4.2" d="M93 90.5Q104 85 116.5 90M147 90.5Q136 85 123.5 90"/>
+
+      <!-- straight nose, full lips set in a line -->
+      <path fill="none" stroke="#c99476" stroke-width="2.2" d="M121 106L118 121Q121 125 125 122"/>
+      <path fill="#b65a50" d="M106 137.4Q113 132.4 117.6 133.4Q120 134.6 122.4 133.4Q127 132.4 134 136.8Q120 139.6 106 137.4Z"/>
+      <path fill="#c96d61" d="M107.6 138.6Q120 140.8 132.6 138.2Q127 147.8 120 148Q113 147.8 107.6 138.6Z"/>
+      <path fill="none" stroke="#7d3530" stroke-width="1.8" d="M105.4 137.2Q120 140.6 134.6 136.6"/>
+      <path fill="none" stroke="#e59a8c" stroke-width="1.6" d="M115.6 144.2Q120 145.4 124.4 144.2"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #449dab)"/>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="ij-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="ij-eyes"><path d="M96 108Q104.5 103.5 113 107.5Q104.5 111 96 108ZM144 107.5Q135.5 103 127 107Q135.5 110.5 144 107.5Z"/></clipPath>
+    <clipPath id="ij-face"><path d="M86 104C86 76 100 64 120 64C140 64 154 76 154 104C154 128 152 144 145 154Q134 166 120 166Q106 166 95 154C88 144 86 128 86 104Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#ij-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- the lecture hall map with the red travel line on the left, the golden idol on a temple ledge on the right. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #449dab) 15%, #12161a)"/>
+
+    <g>
+      <rect x="14" y="30" width="70" height="104" fill="#d9c696" stroke="#0a090b" stroke-width="3"/>
+      <path fill="#a98c58" d="M16 44Q26 40 34 46Q40 54 36 64Q30 70 32 80Q28 90 18 88Z"/>
+      <path fill="#a98c58" d="M46 40Q60 36 72 42Q80 50 76 60Q66 64 62 74Q60 88 54 96Q46 92 48 80Q44 70 50 62Q42 52 46 40Z"/>
+      <path fill="#a98c58" d="M60 104Q70 100 78 106Q80 118 72 124Q62 122 60 112Z"/>
+      <path fill="none" stroke="#c03a2b" stroke-width="3" d="M24 60Q34 52 44 60T58 74Q64 90 70 112"/>
+      <g fill="#c03a2b" stroke="#0a090b" stroke-width="1.4">
+        <circle cx="24" cy="60" r="3"/><circle cx="58" cy="74" r="3"/><circle cx="70" cy="112" r="3.4"/>
+      </g>
+      <rect x="10" y="24" width="78" height="8" rx="3" fill="#5a3a24" stroke="#0a090b" stroke-width="2.5"/>
+      <path fill="none" stroke="#0a090b" stroke-width="2" d="M49 134V142"/>
+      <circle cx="49" cy="144" r="3" fill="#c9a23f" stroke="#0a090b" stroke-width="1.6"/>
+    </g>
+
+    <g>
+      <!-- temple stones and the ledge the idol waits on -->
+      <rect x="158" y="18" width="80" height="220" fill="#5d5444" stroke="#0a090b" stroke-width="3"/>
+      <g fill="none" stroke="#3f382c" stroke-width="2.5">
+        <path d="M158 54H238M158 92H238M158 172H238M158 210H238"/>
+        <path d="M196 18V54M216 54V92M180 54V92M196 172V210M216 210V238M178 210V238"/>
+      </g>
+      <path fill="#4a4236" d="M166 130H238V172H166Z"/>
+      <rect x="160" y="124" width="80" height="10" fill="#7a6e58" stroke="#0a090b" stroke-width="3"/>
+      <!-- the Chachapoyan fertility idol -->
+      <path fill="#d9a83a" stroke="#0a090b" stroke-width="2.5" d="M186 124Q182 116 186 110Q182 104 184 96Q186 86 196 86Q206 86 208 96Q210 104 206 110Q210 116 206 124Z"/>
+      <path fill="#a87a22" d="M202 88Q208 92 208 98Q208 106 204 110Q208 116 205 124H198Q204 116 200 110Q206 102 202 88Z"/>
+      <path fill="none" stroke="#7a5414" stroke-width="2" d="M190 98H194M198 98H202M193 104Q196 106 199 104M186 110Q196 114 206 110"/>
+      <path fill="none" stroke="#f6d872" stroke-width="2" d="M188 94Q190 90 194 89"/>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(0 -6) translate(120 240) scale(.93) translate(-120 -240)">
+
+      <!-- the brown leather jacket, worn in -->
+      <path fill="#5e3c24" stroke="#0a090b" stroke-width="4" d="M28 275C30 226 48 200 88 188L104 178H136L152 188C192 200 210 226 212 275Z"/>
+      <path fill="#7a5234" d="M40 275C42 238 54 214 80 198L68 275Z"/>
+      <path fill="#472c19" d="M200 275C198 238 186 214 160 198L172 275Z"/>
+
+      <!-- neck, the open khaki shirt -->
+      <path fill="#e0b38e" stroke="#0a090b" stroke-width="3.5" d="M105 146V184H135V146Z"/>
+      <path fill="#c79874" d="M106.8 148Q120 170 133.2 148V162Q120 180 106.8 162Z"/>
+      <path fill="#cdb98a" stroke="#0a090b" stroke-width="3" d="M98 180L120 262L142 180Z"/>
+      <path fill="#e0b38e" stroke="#0a090b" stroke-width="2.5" d="M108 180L120 212L132 180Z"/>
+      <path fill="#cdb98a" stroke="#0a090b" stroke-width="3" d="M106 172L92 186L102 210L114 194Z"/>
+      <path fill="#b8a273" stroke="#0a090b" stroke-width="3" d="M134 172L148 186L138 210L126 194Z"/>
+
+      <!-- the jacket's wide collar -->
+      <path fill="#6b4529" stroke="#0a090b" stroke-width="3" d="M100 180L76 206L90 212L82 224L116 270H122L106 214Z"/>
+      <path fill="#553620" stroke="#0a090b" stroke-width="3" d="M140 180L164 206L150 212L158 224L124 270H118L134 214Z"/>
+
+      <!-- the satchel strap across his chest -->
+      <path fill="#77725c" stroke="#0a090b" stroke-width="2.5" d="M62 202L72 196L182 275H164Z"/>
+      <path fill="none" stroke="#5c5846" stroke-width="1.6" d="M64 204L167 275"/>
+      <g transform="rotate(35.6 98 224)">
+        <rect x="93" y="216" width="10" height="16" rx="1.5" fill="none" stroke="#0a090b" stroke-width="4.6"/>
+        <rect x="93" y="216" width="10" height="16" rx="1.5" fill="none" stroke="#c9c4b4" stroke-width="2.2"/>
+        <path fill="none" stroke="#c9c4b4" stroke-width="2" d="M98 216V232"/>
+      </g>
+
+      <!-- ears, hair over their tops -->
+      <path fill="#e8bd98" stroke="#0a090b" stroke-width="3.5" d="M87 100Q75 98 76 110Q78 122 88 122Z"/>
+      <path fill="#d6a882" stroke="#0a090b" stroke-width="3.5" d="M153 100Q165 98 164 110Q162 122 152 122Z"/>
+      <path fill="#4a3220" d="M80 94Q77 100 80 104Q84 100 88 102L89 94Z"/>
+      <path fill="#4a3220" d="M160 94Q163 100 160 104Q156 100 152 102L151 94Z"/>
+
+      <!-- face: broad, square at the jaw, outdoors-tanned -->
+      <path fill="#ecc19c" stroke="#0a090b" stroke-width="4" d="M86 104C86 76 100 64 120 64C140 64 154 76 154 104C154 128 152 144 145 154Q134 166 120 166Q106 166 95 154C88 144 86 128 86 104Z"/>
+      <g clip-path="url(#ij-face)">
+        <path fill="#d6a882" d="M154 104C154 128 152 144 145 154Q134 166 120 166C136 156 146 130 146 100C146 86 141 76 134 68C148 72 154 86 154 104Z"/>
+        <!-- the brim's shadow across the brow -->
+        <path fill="#d6a882" d="M80 60H160V99Q120 108 80 99Z"/>
+        <!-- stubble over jaw and lip -->
+        <path fill="#6e5038" fill-opacity=".2" d="M86 118Q94 128 104 130Q110 130.6 114 131.6Q120 133.4 126 131.6Q132 130.4 138 129.6Q147 127.6 154 118V170H86Z"/>
+        <path fill="none" stroke="#5a4030" stroke-width="1.4" stroke-opacity=".3" d="M87.5 133.2h.6M93.5 133.0h.6M98.1 133.7h.6M101.7 134.0h.6M106.6 133.8h.6M111.7 133.0h.6M117.8 134.8h.6M121.9 133.3h.6M128.4 135.1h.6M133.2 133.8h.6M139.4 132.9h.6M144.1 133.5h.6M146.9 133.1h.6M152.4 134.8h.6M87.0 138.2h.6M93.4 137.7h.6M98.1 137.0h.6M101.7 137.3h.6M108.5 137.8h.6M112.4 138.2h.6M117.9 137.5h.6M123.9 138.5h.6M127.2 138.2h.6M133.1 138.9h.6M138.7 137.5h.6M144.4 137.1h.6M147.8 138.6h.6M152.0 138.0h.6M86.6 142.4h.6M93.8 142.2h.6M99.1 141.6h.6M103.6 142.2h.6M137.7 142.4h.6M141.6 141.9h.6M147.0 141.1h.6M151.7 142.6h.6M86.9 145.4h.6M92.7 146.9h.6M96.7 145.9h.6M103.1 146.9h.6M109.0 146.9h.6M117.6 146.9h.6M138.3 145.4h.6M141.5 145.8h.6M147.6 146.2h.6M154.4 146.5h.6M88.0 150.3h.6M93.5 148.9h.6M99.2 150.7h.6M104.1 150.7h.6M107.7 149.8h.6M111.8 150.3h.6M116.7 149.0h.6M122.1 149.2h.6M127.5 148.9h.6M131.5 149.2h.6M136.8 149.7h.6M141.6 150.9h.6M148.3 149.2h.6M152.3 149.6h.6M87.6 153.1h.6M94.0 155.2h.6M97.9 154.0h.6M101.8 153.0h.6M107.5 153.4h.6M114.0 153.2h.6M116.6 155.1h.6M123.1 153.2h.6M128.1 152.9h.6M133.1 155.1h.6M139.1 154.5h.6M142.3 153.7h.6M147.0 154.7h.6M153.1 154.7h.6M87.5 157.3h.6M93.9 159.2h.6M99.1 158.7h.6M104.0 158.6h.6M107.2 158.0h.6M112.6 156.9h.6M116.6 157.5h.6M122.3 158.5h.6M129.4 157.9h.6M134.3 159.2h.6M139.4 157.7h.6M142.2 157.3h.6M147.1 157.3h.6M153.4 159.0h.6M89.0 162.0h.6M93.5 162.7h.6M96.8 162.4h.6M104.2 162.7h.6M108.8 161.9h.6M112.0 162.7h.6M117.5 162.7h.6M124.4 161.8h.6M127.7 163.1h.6M133.7 161.2h.6M136.9 161.2h.6M144.2 162.7h.6M146.9 162.8h.6M154.4 162.4h.6"/>
+      </g>
+      <path fill="none" stroke="#0a090b" stroke-width="4" d="M86 104C86 128 88 144 95 154Q106 166 120 166Q134 166 145 154C152 144 154 128 154 104"/>
+
+      <!-- the narrowed hazel squint, one brow up -->
+      <path fill="#fff" d="M96 108Q104.5 103.5 113 107.5Q104.5 111 96 108ZM144 107.5Q135.5 103 127 107Q135.5 110.5 144 107.5Z"/>
+      <g clip-path="url(#ij-eyes)">
+        <circle cx="105" cy="107.4" r="4.2" fill="#7a7046"/><circle cx="135" cy="106.9" r="4.2" fill="#7a7046"/>
+        <circle cx="105" cy="107.4" r="2.2" fill="#0a090b"/><circle cx="135" cy="106.9" r="2.2" fill="#0a090b"/>
+        <circle cx="106.3" cy="106.2" r="1" fill="#fff"/><circle cx="136.3" cy="105.7" r="1" fill="#fff"/>
+      </g>
+      <path fill="none" stroke="#0a090b" stroke-width="3" d="M95 108Q104.5 103.5 113 107.5M145 107.5Q135.5 103 127 107"/>
+      <path fill="none" stroke="#0a090b" stroke-width="1.4" d="M96 108Q104.5 111 113 107.5M144 107.5Q135.5 110.5 127 107"/>
+      <path fill="none" stroke="#c79874" stroke-width="1.6" d="M99 114Q105 115.4 111 114M129 113.6Q135 115 141 113.6"/>
+      <path fill="none" stroke="#4a3220" stroke-width="4" d="M93 100.5Q103 97.5 115 100.5M125 99Q136 93.5 147 97.5"/>
+
+      <!-- the nose, the crooked half-smile, the scar on the chin -->
+      <path fill="none" stroke="#c08f6a" stroke-width="2.8" d="M122 104Q125 114 126 122Q127.5 128.5 122 129.5Q118 130 115 127"/>
+      <path fill="none" stroke="#c08f6a" stroke-width="1.8" d="M110 130Q106 135 106 140M132 129Q138 133 139 139"/>
+      <path fill="none" stroke="#7c4a3a" stroke-width="2.8" d="M108 144Q116 145.6 123 144.6Q130 143.4 135 139"/>
+      <path fill="none" stroke="#7c4a3a" stroke-width="1.8" d="M135 139Q137.4 140 137.6 142.6"/>
+      <path fill="none" stroke="#c08f6a" stroke-width="2" d="M113 150Q119 152 126 149.6"/>
+      <path fill="none" stroke="#f4dcc4" stroke-width="2" d="M126 156.4Q128.8 155.6 131.4 156.6"/>
+
+      <!-- the fedora: pinched crown, dark band, a wide brim snapped down at the front -->
+      <path fill="#7a5a3a" stroke="#0a090b" stroke-width="3.5" d="M94 80C92 62 95 46 104 38Q112 43 120 41Q128 43 136 38C145 46 148 62 146 80Z"/>
+      <path fill="#5c4228" d="M136 38C145 46 148 62 146 80H136Q140 60 136 38Z"/>
+      <path fill="#5c4228" d="M104 46Q108 58 106 70Q101 60 104 46ZM136 46Q132 58 134 70Q139 60 136 46Z"/>
+      <path fill="none" stroke="#5c4228" stroke-width="2.4" d="M120 43Q118 52 120 62"/>
+      <path fill="none" stroke="#9e7a52" stroke-width="2.6" d="M99 66Q98 54 103 44"/>
+      <path fill="#2a1d14" stroke="#0a090b" stroke-width="3" d="M94 69Q120 65 146 69L146.6 80Q120 76 93.4 80Z"/>
+      <path fill="#7a5a3a" stroke="#0a090b" stroke-width="3.5" d="M56 86C60 76 78 74 94 78Q120 74 146 78C162 74 180 76 184 86C182 94 166 96 152 96Q136 101 120 101Q104 101 88 96C74 96 58 94 56 86Z"/>
+      <path fill="#5c4228" d="M60 89C68 93 80 94 90 93Q106 98 120 98Q134 98 150 93C160 94 172 93 180 89C176 94 164 96 152 96Q136 101 120 101Q104 101 88 96C76 96 64 94 60 89Z"/>
+      <path fill="none" stroke="#9e7a52" stroke-width="2.4" d="M66 82Q80 78 96 81"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #449dab)"/>
+</svg>

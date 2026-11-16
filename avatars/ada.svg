@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="al-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="al-eyes"><path d="M94 105Q104 95.5 116 103.5Q105 111 94 105ZM146 105Q136 95.5 124 103.5Q135 111 146 105Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#al-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- the study: a column of the Analytical Engine's figure wheels on the left, her Note G table pinned on the right. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #7aa2f7) 16%, #0d1017)"/>
+
+    <!-- the engine: a spur gear over a column of brass figure wheels -->
+    <g>
+      <g transform="translate(46 44)">
+        <path fill="#9a7630" stroke="#07090d" stroke-width="2.5" d="M-4 -30H4L5 -24L11 -22L16 -27L22 -21L17 -16L20 -10L26 -9V-1L20 0L18 6L23 11L17 17L12 13L6 16L5 22H-3L-4 16L-10 13L-15 18L-21 12L-16 7L-19 1L-25 0V-8L-19 -9L-17 -15L-22 -20L-16 -26L-11 -21L-5 -24Z"/>
+        <circle r="13" fill="#c9a14a" stroke="#07090d" stroke-width="2"/>
+        <circle r="4" fill="#2a2e3a" stroke="#07090d" stroke-width="2"/>
+        <path fill="none" stroke="#e8c977" stroke-width="2" d="M-9 -7Q-6 -11 -1 -12"/>
+      </g>
+      <path fill="none" stroke="#2a2e3a" stroke-width="5" d="M30 74V200M62 74V200"/>
+      <path fill="none" stroke="#07090d" stroke-width="1.4" d="M27.5 74V200M32.5 74V200M59.5 74V200M64.5 74V200"/>
+      <rect x="16" y="72" width="62" height="6" rx="2" fill="#9a7630" stroke="#07090d" stroke-width="2"/>
+      <g fill="#c9a14a" stroke="#07090d" stroke-width="2">
+        <rect x="20" y="84" width="20" height="9" rx="4.5"/><rect x="52" y="84" width="20" height="9" rx="4.5"/>
+        <rect x="20" y="100" width="20" height="9" rx="4.5"/><rect x="52" y="100" width="20" height="9" rx="4.5"/>
+        <rect x="20" y="116" width="20" height="9" rx="4.5"/><rect x="52" y="116" width="20" height="9" rx="4.5"/>
+        <rect x="20" y="132" width="20" height="9" rx="4.5"/><rect x="52" y="132" width="20" height="9" rx="4.5"/>
+        <rect x="20" y="148" width="20" height="9" rx="4.5"/><rect x="52" y="148" width="20" height="9" rx="4.5"/>
+        <rect x="20" y="164" width="20" height="9" rx="4.5"/><rect x="52" y="164" width="20" height="9" rx="4.5"/>
+      </g>
+      <g fill="none" stroke="#7a5a22" stroke-width="1.4">
+        <path d="M25 86V91M30 86V91M35 86V91M57 86V91M62 86V91M67 86V91"/>
+        <path d="M25 102V107M30 102V107M35 102V107M57 102V107M62 102V107M67 102V107"/>
+        <path d="M25 118V123M30 118V123M35 118V123M57 118V123M62 118V123M67 118V123"/>
+        <path d="M25 134V139M30 134V139M35 134V139M57 134V139M62 134V139M67 134V139"/>
+        <path d="M25 150V155M30 150V155M35 150V155M57 150V155M62 150V155M67 150V155"/>
+        <path d="M25 166V171M30 166V171M35 166V171M57 166V171M62 166V171M67 166V171"/>
+      </g>
+    </g>
+
+    <!-- Note G: the table for the Bernoulli numbers, pinned to the panelling -->
+    <g transform="rotate(4 194 90)">
+      <rect x="164" y="34" width="60" height="100" fill="#efe4c8" stroke="#07090d" stroke-width="3"/>
+      <rect x="164" y="34" width="60" height="100" fill="none" stroke="#d6c8a4" stroke-width="2" transform="translate(2 2) scale(.98)"/>
+      <text x="194" y="48" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="9" font-weight="700" fill="#3a2a1a">Note G</text>
+      <path fill="none" stroke="#6b5a40" stroke-width="1.2" d="M168 54H220M168 62H220M168 70H220M168 78H220M168 86H220M168 94H220M168 102H220M168 110H220M168 118H220M168 126H220M180 54V130M196 54V130"/>
+      <g fill="none" stroke="#3a2a1a" stroke-width="1.6">
+        <path d="M170 58h6M184 58h8M200 58h14M170 66h5M184 66h9M200 66h10M170 74h6M184 74h7M200 74h16M170 82h5M184 82h9M200 82h12M170 90h6M184 90h8M200 90h15M170 98h5M184 98h7M200 98h11"/>
+      </g>
+      <circle cx="194" cy="37" r="2.4" fill="#b3473b" stroke="#07090d" stroke-width="1.2"/>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(0 -4) translate(120 240) scale(.93) translate(-120 -240)">
+
+      <!-- the black lace veil, pinned behind the rose and falling down her left side -->
+      <path fill="#232634" stroke="#07090d" stroke-width="3" d="M150 58Q166 46 182 52C188 80 190 110 194 140Q200 142 198 150Q204 154 200 162Q206 168 202 176Q208 182 204 190Q210 196 206 204V280H170L162 150Z"/>
+      <g fill="#474c60">
+        <circle cx="180" cy="120" r="2.4"/><circle cx="186" cy="152" r="2.4"/><circle cx="190" cy="184" r="2.4"/>
+      </g>
+      <path fill="none" stroke="#474c60" stroke-width="2" d="M176 90Q182 98 180 106M190 166Q184 172 186 178"/>
+
+      <!-- lilac satin gown under a sheer yoke -->
+      <path fill="#a68cc4" stroke="#07090d" stroke-width="4" d="M50 280V244C54 212 74 198 100 190H140C166 198 186 212 190 244V280Z"/>
+      <path fill="#c3add9" d="M60 280V244C64 222 78 208 96 200L84 280Z"/>
+      <path fill="#8a6fa9" d="M180 280V244C176 222 162 208 144 200L156 280Z"/>
+      <path fill="#ddcfe8" stroke="#07090d" stroke-width="3" d="M100 190Q120 184 140 190L148 220Q120 232 92 220Z"/>
+      <path fill="#c9b8da" d="M134 190L140 190L148 220Q144 222 140 223Z"/>
+      <path fill="none" stroke="#232634" stroke-width="3" d="M93 222Q97 228 101 224Q105 230 109 226Q113 232 117 227Q121 233 125 227Q129 232 133 226Q137 230 141 224Q145 228 148 222"/>
+
+      <!-- black lace over both shoulders, scalloped at the edge -->
+      <path fill="#232634" stroke="#07090d" stroke-width="3" d="M100 190C84 194 70 204 62 214Q72 220 70 228Q80 230 80 238Q90 238 92 246Q100 244 104 252L88 280H40V240C46 212 70 196 100 190Z"/>
+      <path fill="#232634" stroke="#07090d" stroke-width="3" d="M140 190C156 194 170 204 178 214Q168 220 170 228Q160 230 160 238Q150 238 148 246Q140 244 136 252L152 280H200V240C194 212 170 196 140 190Z"/>
+      <g fill="none" stroke="#4d5266" stroke-width="2">
+        <path d="M66 236Q72 230 78 234M54 250Q60 244 68 248M178 236Q172 230 166 234M186 250Q180 244 172 248"/>
+        <circle cx="62" cy="226" r="2.2"/><circle cx="72" cy="258" r="2.2"/><circle cx="178" cy="226" r="2.2"/><circle cx="168" cy="258" r="2.2"/>
+      </g>
+
+      <!-- a long neck -->
+      <path fill="#f4d8c6" stroke="#07090d" stroke-width="3.5" d="M110 146V190Q120 195 130 190V146Z"/>
+      <path fill="#e4bfa9" d="M111.8 148Q120 166 128.2 148V162Q120 176 111.8 162Z"/>
+
+      <!-- face: a soft oval, pale, rosy at the cheeks -->
+      <path fill="#f6dccb" stroke="#07090d" stroke-width="4" d="M89 102C89 74 103 61 120 61C137 61 151 74 151 102C151 126 145 144 133 155Q127 161 120 161Q113 161 107 155C95 144 89 126 89 102Z"/>
+      <path fill="#ecc7b2" d="M151 102C151 126 145 144 133 155Q127 161 120 161C134 151 143 129 143 101C143 87 138 77 131 69C145 73 151 87 151 102Z"/>
+      <ellipse cx="101" cy="126" rx="8" ry="5.5" fill="#ec938c" fill-opacity=".45"/>
+      <ellipse cx="139" cy="126" rx="8" ry="5.5" fill="#ec938c" fill-opacity=".45"/>
+
+      <!-- dark brown hair, parted in the middle, smoothed down over the temples and rolled into a loop over each ear -->
+      <path fill="#4a2e1c" stroke="#07090d" stroke-width="3.5" d="M120 44C146 44 164 60 168 86Q184 94 182 114Q180 132 162 134Q150 134 146 126Q150 118 150 104Q148 82 136 72Q128 66 120 66Q112 66 104 72Q92 82 90 104Q90 118 94 126Q90 134 78 134Q60 132 58 114Q56 94 72 86C76 60 94 44 120 44Z"/>
+      <path fill="#2e1b10" d="M60 118Q62 128 72 132Q84 134 92 126Q90 120 90 114Q80 124 60 118ZM180 118Q178 128 168 132Q156 134 148 126Q150 120 150 114Q160 124 180 118Z"/>
+      <path fill="none" stroke="#2e1b10" stroke-width="2" d="M120 47V65M117 66Q104 70 96 82Q92 90 90 100M123 66Q136 70 144 82Q148 90 150 100M112 49Q98 56 90 74M128 49Q142 56 150 74"/>
+      <path fill="none" stroke="#2e1b10" stroke-width="2.2" d="M62 106Q76 96 92 106M178 106Q164 96 148 106"/>
+      <path fill="none" stroke="#7d5535" stroke-width="3" d="M108 52C98 57 90 66 86 80M132 52C142 57 150 66 154 80"/>
+      <path fill="none" stroke="#9a6a42" stroke-width="3.4" d="M63 99Q76 89 90 96M177 99Q164 89 150 96"/>
+      <path fill="none" stroke="#7d5535" stroke-width="2.4" d="M62 113Q76 106 90 114M178 113Q164 106 150 114"/>
+
+      <!-- the double ribbon set back across the crown -->
+      <path fill="none" stroke="#07090d" stroke-width="5.5" d="M80 80Q120 34 160 80"/>
+      <path fill="none" stroke="#f1e7cf" stroke-width="2.6" d="M80 80Q120 34 160 80"/>
+
+      <!-- the yellow rose, with black lace leaves above it -->
+      <g stroke="#07090d" stroke-width="2">
+        <g fill="#232634">
+          <path d="M156 64Q152 50 160 42Q166 52 162 64Z"/>
+          <path d="M162 64Q166 50 178 46Q178 58 166 66Z"/>
+          <path d="M166 68Q178 60 190 64Q182 74 168 72Z"/>
+          <path d="M166 74Q180 76 186 86Q174 88 164 78Z"/>
+        </g>
+        <circle cx="181" cy="58" r="4.2" fill="#e8c24a"/>
+        <circle cx="160" cy="70" r="10" fill="#e8c24a"/>
+        <path fill="#c99a2e" stroke="none" d="M160 80A10 10 0 0 0 170 70Q166 77 160 78Z"/>
+        <path fill="none" stroke="#a9852a" stroke-width="1.8" d="M160 74Q155 73 155 68Q156 63 161 63Q166 64 166 69Q165 74 160 75M159 70Q160 67 162 68M152 66Q151 72 154 76M168 74Q166 78 162 79"/>
+        <path fill="none" stroke="#fbe9a0" stroke-width="1.6" d="M153 67Q155 62 159 61"/>
+        <circle cx="178" cy="96" r="3.8" fill="#e8c24a"/>
+      </g>
+
+      <!-- big dark eyes under a wide, warm lid and long brown brows; the lash line heavy at the outer corner -->
+      <path fill="#ecc3ab" d="M91 103Q93 90 104 89Q114 90 118 101Q104 95 91 103Z"/>
+      <path fill="#e2b39b" d="M149 103Q147 90 136 89Q126 90 122 101Q136 95 149 103Z"/>
+      <path fill="#fff" d="M94 105Q104 95.5 116 103.5Q105 111 94 105Z"/>
+      <path fill="#fff" d="M146 105Q136 95.5 124 103.5Q135 111 146 105Z"/>
+      <g clip-path="url(#al-eyes)">
+        <circle cx="105" cy="103.6" r="6.2" fill="#4a2c1a"/><circle cx="135" cy="103.6" r="6.2" fill="#4a2c1a"/>
+        <circle cx="105" cy="103.6" r="3" fill="#07090d"/><circle cx="135" cy="103.6" r="3" fill="#07090d"/>
+        <circle cx="107" cy="101.6" r="1.6" fill="#fff"/><circle cx="137" cy="101.6" r="1.6" fill="#fff"/>
+      </g>
+      <circle cx="115.6" cy="104.2" r="1.2" fill="#e08a8a"/><circle cx="124.4" cy="104.2" r="1.2" fill="#e08a8a"/>
+      <path fill="none" stroke="#07090d" stroke-width="3" d="M89.5 101.5L94 105Q104 95.5 116 103.5M150.5 101.5L146 105Q136 95.5 124 103.5"/>
+      <path fill="none" stroke="#7a4a3a" stroke-width="1.4" d="M94 105Q105 111 116 103.5M146 105Q135 111 124 103.5"/>
+      <path fill="none" stroke="#c98f75" stroke-width="1.6" d="M95 97.5Q104 92 113 96M145 97.5Q136 92 127 96"/>
+      <path fill="none" stroke="#5a3420" stroke-width="2.6" d="M90 92Q99 84.5 115.5 89M150 92Q141 84.5 124.5 89"/>
+      <!-- a long straight nose with a defined tip; a small rosebud mouth, the lower lip full -->
+      <path fill="#ecc7b2" d="M122.6 100Q124.4 112 126.4 120.4Q124 123 121 122.6Z"/>
+      <path fill="none" stroke="#c48a70" stroke-width="2.4" d="M122.6 98Q124.2 111 126.2 119.6Q125 124.4 119.6 123.6Q116.4 123 115.4 120.6"/>
+      <circle cx="118.6" cy="121.4" r="1.3" fill="#b07258"/>
+      <path fill="#c8505a" d="M112.6 137.6Q116.4 134 119 135.6Q120 136.4 121 135.6Q123.6 134 127.4 137.6Q120 139.4 112.6 137.6Z"/>
+      <path fill="#d9707a" d="M114 138.6Q120 140.2 126 138.6Q124.6 144.4 120 144.6Q115.4 144.4 114 138.6Z"/>
+      <path fill="#f0a2a6" d="M117.4 141Q120 140.4 122.6 141Q121 142.4 120 142.4Q119 142.4 117.4 141Z"/>
+      <path fill="none" stroke="#8a3040" stroke-width="1.5" d="M112 137.4Q120 140.4 128 137.4"/>
+      <path fill="none" stroke="#e2b39b" stroke-width="1.8" d="M116 149Q120 150.6 124 149"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #7aa2f7)"/>
+</svg>

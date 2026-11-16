@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="jd-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#jd-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Mega-City One at night: city blocks with their lights on, a searchlight over the sector. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #e0af68) 13%, #10131b)"/>
+    <path fill="#e8d9a8" fill-opacity=".09" d="M8 40L96 8H118L8 70Z"/>
+
+    <g stroke="#07090d" stroke-width="3">
+      <rect x="12" y="58" width="36" height="190" fill="#1d212c"/>
+      <rect x="44" y="92" width="30" height="150" fill="#262b38"/>
+      <path fill="#1d212c" d="M24 58V44H36V58"/>
+      <rect x="166" y="34" width="40" height="210" fill="#262b38"/>
+      <rect x="202" y="78" width="30" height="170" fill="#1d212c"/>
+      <path fill="none" d="M186 34V16"/>
+    </g>
+    <circle cx="186" cy="15" r="2.6" fill="#ff6b5e"/>
+    <g fill="#e6c34f">
+      <rect x="18" y="66" width="6" height="5"/><rect x="36" y="66" width="6" height="5"/>
+      <rect x="18" y="80" width="6" height="5"/><rect x="27" y="94" width="6" height="5"/>
+      <rect x="36" y="108" width="6" height="5"/><rect x="18" y="122" width="6" height="5"/>
+      <rect x="50" y="100" width="6" height="5"/><rect x="62" y="114" width="6" height="5"/>
+      <rect x="50" y="128" width="6" height="5"/>
+      <rect x="172" y="44" width="6" height="5"/><rect x="194" y="44" width="6" height="5"/>
+      <rect x="183" y="58" width="6" height="5"/><rect x="172" y="72" width="6" height="5"/>
+      <rect x="194" y="86" width="6" height="5"/><rect x="183" y="100" width="6" height="5"/>
+      <rect x="208" y="86" width="6" height="5"/><rect x="220" y="100" width="6" height="5"/>
+      <rect x="208" y="114" width="6" height="5"/>
+    </g>
+    <g fill="#5fa8e6">
+      <rect x="27" y="80" width="6" height="5"/><rect x="62" y="100" width="6" height="5"/>
+      <rect x="194" y="58" width="6" height="5"/><rect x="172" y="100" width="6" height="5"/>
+      <rect x="220" y="128" width="6" height="5"/>
+    </g>
+
+    <!-- the character, set back from the city -->
+    <g transform="translate(0 -6) translate(120 240) scale(.93) translate(-120 -240)">
+      <!-- the black uniform, zipped up the middle -->
+      <path fill="#1f2330" stroke="#07090d" stroke-width="4" d="M26 275V246C28 210 52 192 92 182H148C188 192 212 210 214 246V275Z"/>
+      <path fill="#2c3242" d="M38 275V246C40 220 56 202 80 192L66 275Z"/>
+      <path fill="#171a24" d="M202 275V246C200 220 184 202 160 192L174 275Z"/>
+      <path fill="none" stroke="#2c3242" stroke-width="2.4" d="M120 196V275"/>
+
+      <!-- high collar under the chin -->
+      <path fill="#1f2330" stroke="#07090d" stroke-width="3.5" d="M94 166Q120 178 146 166L150 192Q120 206 90 192Z"/>
+      <path fill="none" stroke="#2c3242" stroke-width="2" d="M96 174Q120 186 144 174"/>
+
+      <!-- green pad on the right shoulder -->
+      <path fill="#4f7d3b" stroke="#07090d" stroke-width="3.5" d="M84 186Q56 186 40 204Q32 216 34 232L64 228Q70 206 90 196Z"/>
+      <path fill="#6a9a4c" d="M80 190Q58 192 46 206Q40 214 40 224L48 223Q50 208 66 198Z"/>
+      <path fill="none" stroke="#3a5e2b" stroke-width="2.4" d="M44 212L68 204M40 222L62 216"/>
+
+      <!-- the gold eagle on the left shoulder: head on top, wing feathers falling over the arm -->
+      <path fill="#d6a640" stroke="#07090d" stroke-width="3.5" d="M150 188Q170 178 190 184Q212 194 214 222L210 244L196 234L188 246L176 232L166 240Q164 214 150 196Z"/>
+      <path fill="#a87a26" d="M196 234L188 246L176 232L166 240Q166 226 160 214Q178 222 196 234Z"/>
+      <path fill="#f0cd6a" d="M158 190Q176 182 192 188Q182 188 168 196Z"/>
+      <path fill="none" stroke="#a87a26" stroke-width="2.4" d="M170 204Q188 206 204 222M166 214Q182 216 200 232"/>
+      <path fill="#d6a640" stroke="#07090d" stroke-width="3" d="M176 186Q186 172 200 176Q208 180 206 188L198 186L194 194Q186 188 176 186Z"/>
+      <circle cx="197" cy="181" r="1.8" fill="#07090d"/>
+
+      <!-- the badge -->
+      <path fill="#d6a640" stroke="#07090d" stroke-width="2.5" d="M126 214H156L154 230Q148 238 141 240Q134 238 128 230Z"/>
+      <path fill="#f0cd6a" d="M129 217H153L152.4 220H129.6Z"/>
+      <text x="141" y="228.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#3a2a10">DREDD</text>
+
+      <!-- the chain from the eagle to the badge -->
+      <g fill="none" stroke="#07090d" stroke-width="4.4"><ellipse cx="168.0" cy="198.0" rx="4.4" ry="2.4" transform="rotate(101 168.0 198.0)"/><ellipse cx="165.8" cy="205.1" rx="4" ry="1.3" transform="rotate(114 165.8 205.1)"/><ellipse cx="162.6" cy="210.5" rx="4.4" ry="2.4" transform="rotate(131 162.6 210.5)"/><ellipse cx="158.2" cy="214.1" rx="4" ry="1.3" transform="rotate(151 158.2 214.1)"/><ellipse cx="152.6" cy="215.9" rx="4.4" ry="2.4" transform="rotate(171 152.6 215.9)"/><ellipse cx="146.0" cy="216.0" rx="4" ry="1.3" transform="rotate(-174 146.0 216.0)"/></g>
+      <g fill="none" stroke="#b4bac4" stroke-width="2"><ellipse cx="168.0" cy="198.0" rx="4.4" ry="2.4" transform="rotate(101 168.0 198.0)"/><ellipse cx="165.8" cy="205.1" rx="4" ry="1.3" transform="rotate(114 165.8 205.1)"/><ellipse cx="162.6" cy="210.5" rx="4.4" ry="2.4" transform="rotate(131 162.6 210.5)"/><ellipse cx="158.2" cy="214.1" rx="4" ry="1.3" transform="rotate(151 158.2 214.1)"/><ellipse cx="152.6" cy="215.9" rx="4.4" ry="2.4" transform="rotate(171 152.6 215.9)"/><ellipse cx="146.0" cy="216.0" rx="4" ry="1.3" transform="rotate(-174 146.0 216.0)"/></g>
+
+      <!-- the jaw: wide, square, set -->
+      <path fill="#dcae8e" stroke="#07090d" stroke-width="4" d="M88 110L88 152Q90 166 102 174Q110 180 120 180Q130 180 138 174Q150 166 152 152L152 110Z"/>
+      <path fill="#c49376" d="M152 110L152 152Q150 166 138 174Q130 180 120 180Q138 170 144 152L146 110Z"/>
+      <path fill="#c49376" fill-opacity=".4" d="M89 146Q91 166 103 174Q111 180 120 180Q129 180 137 174Q149 166 151 146Q146 158 136 162Q128 166 120 166Q112 166 104 162Q94 158 89 146Z"/>
+      <path fill="none" stroke="#c49376" stroke-width="2.4" d="M99 132Q97 146 101 156M141 132Q143 146 139 156M116 173Q120 175 124 173"/>
+      <path fill="none" stroke="#c49376" stroke-width="2.4" d="M114 134Q120 138 126 134"/>
+
+      <!-- the mouth turned down hard at both ends -->
+      <path fill="none" stroke="#6e3e30" stroke-width="3.8" d="M101 160Q104 152 112 151L128 151Q136 152 139 160"/>
+      <path fill="none" stroke="#c49376" stroke-width="2" d="M112 158Q120 160 128 158"/>
+
+      <!-- helmet shell -->
+      <path fill="#2b2f38" stroke="#07090d" stroke-width="4" d="M74 106C72 64 94 34 120 34C146 34 168 64 166 106Z"/>
+      <path fill="#404653" d="M84 94C84 64 98 44 116 40C104 50 96 68 94 94Z"/>
+      <path fill="#1d2027" d="M166 106C168 64 146 34 120 34C140 46 152 66 154 106Z"/>
+
+      <path fill="none" stroke="#1d2027" stroke-width="2.4" d="M104 50Q104 41 111 36.5M136 50Q136 41 129 36.5"/>
+      <!-- gold grille on the brow -->
+      <path fill="#d6a640" stroke="#07090d" stroke-width="3" d="M103 50Q120 45 137 50L133 84H107Z"/>
+      <path fill="none" stroke="#a87a26" stroke-width="2.6" d="M112 56V80M120 54V80M128 56V80"/>
+      <path fill="none" stroke="#f0cd6a" stroke-width="2" d="M107 54Q120 50 133 54"/>
+
+      <!-- red frame: the cheek guards and the X across the visor -->
+      <path fill="#c62f2b" stroke="#07090d" stroke-width="4" d="M72 84L120 98L168 84Q175 118 171 150L161 161Q151 163 146 155L148 126Q120 132 92 126L94 155Q89 163 79 161L69 150Q65 118 72 84Z"/>
+      <path fill="#e04a3f" d="M75 90L80 91.5Q78 122 82 148L74 148Q70 118 75 90Z"/>
+      <path fill="#9a2120" d="M165 90L160 91.5Q162 122 158 148L166 148Q170 118 165 90Z"/>
+      <g fill="#0b0d12" stroke="#07090d" stroke-width="2.5">
+        <path d="M83 92.5L113.5 103.5L84 122.5Z"/>
+        <path d="M157 92.5L126.5 103.5L156 122.5Z"/>
+        <path d="M120 109.5L92.5 126.2Q120 131.6 147.5 126.2Z"/>
+      </g>
+      <path fill="#33405a" d="M86 96.5L96 100L87 108Z"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #e0af68)"/>
+</svg>

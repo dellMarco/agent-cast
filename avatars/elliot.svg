@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="el-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="el-hood"><path d="M87 112C85 76 100 54 120 54C140 54 155 76 153 112C153 140 144 166 120 192C96 166 87 140 87 112Z"/></clipPath>
+    <clipPath id="el-eyes"><path d="M95.5 106Q106 97 116.5 105Q106 112.5 95.5 106ZM144.5 106Q134 97 123.5 105Q134 112.5 144.5 106Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#el-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- his room at night: Qwerty's tank, burned CDs, a monitor on a shelf. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #7aa2f7) 16%, #0d1017)"/>
+    <g transform="translate(240 0) scale(-1 1)">
+    <rect x="8" y="136" width="66" height="6" fill="#2a2e3a" stroke="#07090d" stroke-width="2"/>
+    <g>
+      <path fill="#16384f" fill-opacity=".9" stroke="#9fc7e0" stroke-width="2.5" d="M58 92L68 82V126L58 136Z"/>
+      <path fill="#cfe6f4" fill-opacity=".14" stroke="#9fc7e0" stroke-width="2.5" d="M16 92L26 82H68L58 92Z"/>
+      <rect x="16" y="92" width="42" height="44" fill="#14242f" fill-opacity=".6" stroke="#9fc7e0" stroke-width="2.5"/>
+      <rect x="17.5" y="100" width="39" height="34.5" fill="#22506f" fill-opacity=".9"/>
+      <path fill="none" stroke="#cfe6f4" stroke-opacity=".7" stroke-width="2" d="M17.5 100H56.5"/>
+      <path fill="none" stroke="#cfe6f4" stroke-opacity=".5" stroke-width="2.5" d="M23 106V124"/>
+      <g transform="translate(-12 3)">
+        <path fill="#ff5a4f" stroke="#7d1f1a" stroke-width="1.6" d="M36 112Q44 104 52 111L60 104Q60 112 62 118L52 115Q44 122 36 112Z"/>
+        <circle cx="41" cy="111" r="1.4" fill="#07090d"/>
+      </g>
+    </g>
+    <g stroke="#07090d" stroke-width="1.6">
+      <rect x="18" y="144" width="7" height="34" fill="#c75c5c"/>
+      <rect x="25" y="144" width="7" height="34" fill="#e0c26a"/>
+      <rect x="32" y="144" width="7" height="34" fill="#5f8fb8"/>
+      <rect x="39" y="144" width="7" height="34" fill="#d5d8df"/>
+      <rect x="46" y="144" width="7" height="34" fill="#6fa66f"/>
+      <rect x="53" y="144" width="7" height="34" fill="#8d6fb0"/>
+    </g>
+    </g>
+    <g>
+      <rect x="14" y="34" width="66" height="122" fill="#121a30" stroke="#07090d" stroke-width="3"/>
+      <rect x="14" y="128" width="66" height="28" fill="#1c2540"/>
+      <g fill="#0b101d">
+        <rect x="14" y="88" width="20" height="68"/>
+        <rect x="36" y="66" width="20" height="90"/>
+        <rect x="58" y="100" width="22" height="56"/>
+      </g>
+      <g fill="#8db8ff">
+        <rect x="40" y="74" width="3" height="4"/><rect x="48" y="84" width="3" height="4"/>
+        <rect x="40" y="110" width="3" height="4"/><rect x="19" y="118" width="3" height="4"/>
+        <rect x="64" y="110" width="3" height="4"/>
+      </g>
+      <g fill="#e0c26a">
+        <rect x="48" y="98" width="3" height="4"/><rect x="26" y="98" width="3" height="4"/>
+        <rect x="42" y="130" width="3" height="4"/><rect x="70" y="124" width="3" height="4"/>
+      </g>
+      <path fill="none" stroke="#2a2e3a" stroke-width="5" d="M47 34V156M14 96H80"/>
+      <path fill="none" stroke="#07090d" stroke-width="1.4" d="M44.5 34V156M49.5 34V156M14 93.5H80M14 98.5H80"/>
+      <rect x="14" y="34" width="66" height="122" fill="none" stroke="#2a2e3a" stroke-width="5"/>
+      <rect x="8" y="156" width="78" height="7" fill="#2a2e3a" stroke="#07090d" stroke-width="2"/>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(120 240) scale(.93) translate(-120 -240)">
+    <!-- black hoodie, shoulders first -->
+    <path fill="#292b35" stroke="#07090d" stroke-width="4" d="M24 246C26 206 50 186 86 176H154C190 186 214 206 216 246Z"/>
+    <path fill="#383b48" d="M34 246C36 216 52 198 78 188L68 246Z"/>
+    <path fill="#1f2029" d="M206 246C204 216 188 198 162 188L172 246Z"/>
+
+    <!-- the hood, always up: widest at the ears, tapering into the shoulders, its two edges meeting at the throat -->
+    <path fill="#262832" stroke="#07090d" stroke-width="4" d="M69 118C65 64 92 35 120 35C148 35 175 64 171 118C170 142 162 162 153 176C146 187 133 196 120 203C107 196 94 187 87 176C78 162 70 142 69 118Z"/>
+    <path fill="none" stroke="#454959" stroke-width="3" d="M79 136C73 94 92 56 118 45M161 140C167 118 165 92 153 71"/>
+    <path fill="none" stroke="#14151c" stroke-width="2.5" d="M77 142Q83 164 100 182M163 142Q157 164 140 182"/>
+    <!-- the sewn band along the hood's edge -->
+    <path fill="#34373f" stroke="#07090d" stroke-width="2.5" d="M81 112C79 70 98 47 120 47C142 47 161 70 159 112C159 144 148 174 120 200C92 174 81 144 81 112Z"/>
+    <path fill="#0a0b10" stroke="#07090d" stroke-width="2.5" d="M87 112C85 76 100 54 120 54C140 54 155 76 153 112C153 140 144 166 120 192C96 166 87 140 87 112Z"/>
+
+    <!-- neck, seen through the hood's opening and running on behind it -->
+    <g clip-path="url(#el-hood)">
+      <path fill="#c9a188" stroke="#07090d" stroke-width="3.5" d="M106 148V168Q106 182 100 200H140Q134 182 134 168V148Z"/>
+      <path fill="#a67f67" d="M107.8 150Q120 170 132.2 150V163Q120 180 107.8 163Z"/>
+    </g>
+
+    <!-- face: thin, pale, up too late; hollow cheeks under a long jaw -->
+    <path fill="#eccab0" stroke="#07090d" stroke-width="4" d="M90 100C90 74 104 62 120 62C136 62 150 74 150 100C150 126 145 146 132 155Q125 160 120 160Q115 160 108 155C95 146 90 126 90 100Z"/>
+    <path fill="#dcb79a" d="M150 100C150 126 145 146 132 155Q125 160 120 160C134 150 142 128 142 100C142 86 137 76 130 68C142 72 150 84 150 100Z"/>
+    <path fill="#e2bda1" d="M96 122Q99 134 107 140Q100 138 95 130Z"/>
+
+    <!-- short dark hair, tousled into uneven tufts on the forehead -->
+    <path fill="#17141a" stroke="#07090d" stroke-width="3" d="M91 99C88 74 104 59 120 59C137 59 152 74 149 99Q147 88 143 82Q143 86 139 88Q137 81 132 78Q132 84 127 87Q125 80 119 78Q119 84 113 86Q112 80 106 78Q105 83 100 85Q100 81 98 79Q93 88 91 99Z"/>
+    <path fill="none" stroke="#3b3640" stroke-width="2" d="M103 72Q104 76 106 78M114 66Q116 71 119 75M127 67Q130 72 132 75M139 72Q140 76 142 79"/>
+
+    <!-- sunken eyes under heavy lids: smaller, well inside the face -->
+    <path fill="#a9899a" fill-opacity=".5" d="M97 110Q106 118 115 110Q106 114 97 110Z"/>
+    <path fill="#a9899a" fill-opacity=".5" d="M143 110Q134 118 125 110Q134 114 143 110Z"/>
+    <path fill="#fff" d="M95.5 106Q106 97 116.5 105Q106 112.5 95.5 106Z"/><path fill="#fff" d="M144.5 106Q134 97 123.5 105Q134 112.5 144.5 106Z"/>
+    <g clip-path="url(#el-eyes)">
+      <circle cx="106.5" cy="104.6" r="5.3" fill="#4a3527"/><circle cx="133.5" cy="104.6" r="5.3" fill="#4a3527"/>
+      <circle cx="106.5" cy="104.6" r="2.6" fill="#07090d"/><circle cx="133.5" cy="104.6" r="2.6" fill="#07090d"/>
+      <circle cx="108.2" cy="103.2" r="1.2" fill="#dbe7ff"/><circle cx="135.2" cy="103.2" r="1.2" fill="#dbe7ff"/>
+    </g>
+    <path fill="none" stroke="#07090d" stroke-width="2.3" d="M95.5 106Q106 97 116.5 105Q106 112.5 95.5 106ZM144.5 106Q134 97 123.5 105Q134 112.5 144.5 106Z"/>
+    <path fill="none" stroke="#b98d6e" stroke-width="2" d="M96 99.5Q106 93.5 116.5 98.5M144 99.5Q134 93.5 123.5 98.5"/>
+    <path fill="none" stroke="#17141a" stroke-width="4" d="M94 92Q105 88.5 116 92M146 92Q135 88.5 124 92"/>
+
+    <!-- long nose, full lips, nothing to say -->
+    <path fill="none" stroke="#b98d6e" stroke-width="2.8" d="M121 106L118 125Q121 128 126 125"/>
+    <path fill="#c79280" stroke="#7c5146" stroke-width="1.5" d="M111 142Q116 139.5 120 141Q124 139.5 129 142Q120 144 111 142Z"/>
+    <path fill="#d9a795" d="M113 143Q120 144.6 127 143Q120 149 113 143Z"/>
+
+    <!-- the zip starts where the hood's edges meet, closed all the way down -->
+    <path fill="none" stroke="#0e0f14" stroke-width="6" d="M120 199V246"/>
+    <path fill="none" stroke="#a1a8b5" stroke-width="3" stroke-linecap="butt" stroke-dasharray="2 2.6" d="M120 200V246"/>
+    <rect x="116.5" y="199" width="7" height="6" rx="1.5" fill="#d3d7df" stroke="#07090d" stroke-width="1.8"/>
+    <rect x="118" y="205" width="4" height="10" rx="2" fill="#d3d7df" stroke="#07090d" stroke-width="1.6"/>
+
+    <!-- hood strings, out of the band near the throat -->
+    <circle cx="106" cy="183" r="2.2" fill="#0a0b10" stroke="#8d93a0" stroke-width="1.2"/><circle cx="134" cy="183" r="2.2" fill="#0a0b10" stroke="#8d93a0" stroke-width="1.2"/>
+    <path fill="none" stroke="#b7bcc8" stroke-width="2.6" d="M106 183Q103 204 105 224M134 183Q137 204 135 224"/>
+    <circle cx="105" cy="226" r="2.4" fill="#b7bcc8"/><circle cx="135" cy="226" r="2.4" fill="#b7bcc8"/>
+
+    </g>
+
+    <!-- laptop, lid towards us, moved to the corner so the zip stays visible -->
+    <path fill="#8b93a4" stroke="#07090d" stroke-width="4" d="M146 250L154 196Q155 191 160 191H222Q227 191 228 196V250Z"/>
+    <path fill="#a7aebd" d="M160 195H224V203H158Z"/>
+    <rect x="160" y="208" width="52" height="14" rx="2" fill="#0a0b10"/>
+    <text x="186" y="218.5" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#e7e9ee">fsociety</text>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #7aa2f7)"/>
+</svg>

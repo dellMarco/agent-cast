@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="bb-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <!-- his shirt: big red and orange squares, a checkerboard -->
+    <pattern id="bb-check" width="26" height="26" patternUnits="userSpaceOnUse" x="3" y="2">
+      <rect width="26" height="26" fill="#f29a2e"/>
+      <path fill="#d63a2a" d="M0 0H13V13H0ZM13 13H26V26H13Z"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#bb-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- the building site: scaffolding on the left, a tower crane's jib and hook on the right. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #7aa2f7) 16%, #0d1017)"/>
+
+    <!-- scaffolding: poles, ledgers and two plank decks -->
+    <g>
+      <path fill="none" stroke="#07090d" stroke-width="7" d="M22 20V200M62 20V200M14 60H76M14 120H76M22 120L62 60"/>
+      <path fill="none" stroke="#9aa3b2" stroke-width="4" d="M22 20V200M62 20V200M14 60H76M14 120H76M22 120L62 60"/>
+      <rect x="12" y="52" width="66" height="8" fill="#b9874b" stroke="#07090d" stroke-width="2.5"/>
+      <rect x="12" y="112" width="66" height="8" fill="#b9874b" stroke="#07090d" stroke-width="2.5"/>
+      <path fill="none" stroke="#8a6232" stroke-width="1.6" d="M34 55V58M54 55V58M34 115V118M54 115V118"/>
+      <g fill="#d6dbe3" stroke="#07090d" stroke-width="1.8">
+        <rect x="18" y="64" width="8" height="5" rx="1"/><rect x="58" y="64" width="8" height="5" rx="1"/>
+        <rect x="18" y="124" width="8" height="5" rx="1"/><rect x="58" y="124" width="8" height="5" rx="1"/>
+      </g>
+      <!-- a striped barrier board on the lower deck -->
+      <rect x="14" y="136" width="60" height="12" fill="#f1f1ee" stroke="#07090d" stroke-width="2.5"/>
+      <path fill="#d9433a" d="M20 137.5L28 137.5L22 146.5H15.5V142ZM36 137.5H44L38 146.5H30ZM52 137.5H60L54 146.5H46ZM68 137.5H72.5V142L69 146.5H62Z"/>
+    </g>
+
+    <!-- the crane: a lattice jib across the top, the cable down to a yellow hook -->
+    <g>
+      <path fill="none" stroke="#07090d" stroke-width="6" d="M130 26H240M130 40H240"/>
+      <path fill="none" stroke="#f2c230" stroke-width="3.4" d="M130 26H240M130 40H240"/>
+      <path fill="none" stroke="#07090d" stroke-width="4.5" d="M130 40L142 26L154 40L166 26L178 40L190 26L202 40L214 26L226 40L238 26"/>
+      <path fill="none" stroke="#c99a1a" stroke-width="2.2" d="M130 40L142 26L154 40L166 26L178 40L190 26L202 40L214 26L226 40L238 26"/>
+      <path fill="none" stroke="#07090d" stroke-width="2" d="M196 40V96"/>
+      <rect x="189" y="94" width="14" height="10" rx="2" fill="#f2c230" stroke="#07090d" stroke-width="2.5"/>
+      <path fill="none" stroke="#07090d" stroke-width="6" d="M196 104V112Q196 122 204 122Q210 122 211 116"/>
+      <path fill="none" stroke="#c9ced8" stroke-width="3" d="M196 104V112Q196 122 204 122Q210 122 211 116"/>
+      <!-- a girder on the hook -->
+      <path fill="none" stroke="#07090d" stroke-width="1.6" d="M204 122L178 140M204 122L226 140"/>
+      <rect x="168" y="140" width="64" height="9" fill="#c75c3c" stroke="#07090d" stroke-width="2.5"/>
+      <path fill="none" stroke="#e08a6a" stroke-width="2" d="M172 143.5H228"/>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(120 240) scale(.93) translate(-120 -240)">
+
+      <!-- checked shirt; the big head sits straight on it, no neck showing -->
+      <path fill="url(#bb-check)" stroke="#07090d" stroke-width="4" d="M26 250C28 212 52 192 90 182H150C188 192 212 212 214 250Z"/>
+      <path fill="#7a1a0e" fill-opacity=".25" d="M204 250C202 222 188 204 162 194L170 250Z"/>
+      <path fill="#fff4e0" fill-opacity=".2" d="M36 250C38 224 52 206 78 194L68 250Z"/>
+
+      <!-- pale denim dungarees: the bib and its straps, stitched -->
+      <path fill="#b4cde8" stroke="#07090d" stroke-width="3.5" d="M66 196L84 186L100 214H88Z"/>
+      <path fill="#94b3d8" stroke="#07090d" stroke-width="3.5" d="M174 196L156 186L140 214H152Z"/>
+      <path fill="#b4cde8" stroke="#07090d" stroke-width="4" d="M86 210H154L160 250H80Z"/>
+      <path fill="#94b3d8" d="M144 212H152L158 250H148Z"/>
+      <path fill="none" stroke="#d6e4f4" stroke-width="3" d="M90 216L86 248"/>
+      <path fill="none" stroke="#6f8fb8" stroke-width="1.6" stroke-dasharray="3 3" d="M91 216H149M86 247L90.6 216M154 247L149.4 216M106 226H134V244"/>
+
+      <!-- checked collar points under the chin -->
+      <path fill="url(#bb-check)" stroke="#07090d" stroke-width="3" d="M96 168L80 186L100 202L116 182Z"/>
+      <path fill="url(#bb-check)" stroke="#07090d" stroke-width="3" d="M144 168L160 186L140 202L124 182Z"/>
+
+      <!-- brown hair, only at the sides under the hat -->
+      <path fill="#7a4a2a" stroke="#07090d" stroke-width="3" d="M76 94Q70 108 74 124L84 120L82 96Z"/>
+      <path fill="#62391f" stroke="#07090d" stroke-width="3" d="M164 94Q170 108 166 124L156 120L158 96Z"/>
+
+      <!-- big round ears -->
+      <path fill="#f0b29a" stroke="#07090d" stroke-width="3.5" d="M78 112Q60 106 60 124Q61 142 80 140Z"/>
+      <path fill="#e19c84" stroke="#07090d" stroke-width="3.5" d="M162 112Q180 106 180 124Q179 142 160 140Z"/>
+      <path fill="none" stroke="#c97d66" stroke-width="2.2" d="M75 118Q67 122 70 131Q73 135 78 134M165 118Q173 122 170 131Q167 135 162 134"/>
+
+      <!-- face: a big round head, wide cheeks, a small round chin -->
+      <path fill="#f4bba2" stroke="#07090d" stroke-width="4" d="M76 118C76 88 96 72 120 72C144 72 164 88 164 118C164 146 150 170 120 170C90 170 76 146 76 118Z"/>
+      <path fill="#e6a289" d="M164 118C164 146 150 170 120 170C142 162 155 144 155 118C155 100 148 88 138 80C154 86 164 100 164 118Z"/>
+      <ellipse cx="92" cy="138" rx="9" ry="6" fill="#ee8a7c" fill-opacity=".3"/>
+      <ellipse cx="148" cy="138" rx="9" ry="6" fill="#ee8a7c" fill-opacity=".3"/>
+
+      <!-- the yellow hard hat: a round dome on the back of his head, a thin rim, the raised ridge up the front -->
+      <path fill="#f6cf2a" stroke="#07090d" stroke-width="4" d="M78 96C76 58 96 34 120 34C144 34 164 58 162 96Q120 84 78 96Z"/>
+      <path fill="#d6aa12" d="M162 96C164 58 144 34 120 34C140 42 152 62 152 92Q158 93 162 96Z"/>
+      <path fill="none" stroke="#fde77c" stroke-width="4" d="M88 82C88 62 96 50 106 44"/>
+      <path fill="#f6cf2a" stroke="#07090d" stroke-width="4" d="M74 98Q74 90 80 89Q120 78 160 89Q166 90 166 98Q166 102 160 101Q120 90 80 101Q74 102 74 98Z"/>
+      <path fill="#d6aa12" d="M146 88Q156 89 160 90Q164 92 164 98Q162 96 146 94Z"/>
+      <path fill="#f6cf2a" stroke="#07090d" stroke-width="3" d="M109 37Q120 32 131 37V87Q120 86 109 87Z"/>
+      <path fill="#fde77c" d="M112 38.6Q116 36.4 119 36V86H112Z"/>
+      <path fill="#d6aa12" d="M125 36.2Q128 36.8 129.4 38V86.6H125Z"/>
+
+      <!-- small black eyes, a glint in each, wide apart -->
+      <ellipse cx="102" cy="117" rx="4.6" ry="6" fill="#07090d"/>
+      <ellipse cx="138" cy="117" rx="4.6" ry="6" fill="#07090d"/>
+      <circle cx="103.6" cy="114.6" r="1.6" fill="#fff"/><circle cx="139.6" cy="114.6" r="1.6" fill="#fff"/>
+
+      <!-- the big nose: a broad bridge in shadow, a round bulb of a tip -->
+      <path fill="#e6a289" d="M124 106Q128 118 134 126Q130 124 124 124Z"/>
+      <path fill="none" stroke="#c98068" stroke-width="2.4" d="M124 106Q127 118 133 126"/>
+      <path fill="#f4bba2" stroke="#07090d" stroke-width="3" d="M110 126Q103 132 106 139Q110 145 120 145Q130 145 134 139Q137 132 130 126Q125 122 120 122Q115 122 110 126Z"/>
+      <path fill="#e6a289" d="M128 127Q135 132 133 139Q130 143.6 122 144.4Q130 140 130 134Q130 130 128 127Z"/>
+      <ellipse cx="114" cy="130" rx="3.4" ry="2.6" fill="#fde0cf"/>
+      <!-- the open grin, a little lopsided, top teeth showing -->
+      <path fill="#6e1f1d" stroke="#07090d" stroke-width="3" d="M104 152Q122 157 140 149Q136 163 120 164Q107 163 104 152Z"/>
+      <path fill="#fff" d="M106.4 153.4Q122 157.4 137.8 150.8Q137.2 153.6 136 155Q122 159.6 108.4 157Q107 155.4 106.4 153.4Z"/>
+      <path fill="#d9706a" d="M112 160.6Q121 157.6 131 159.6Q127 163 120 163.2Q115 163 112 160.6Z"/>
+      <path fill="none" stroke="#c98068" stroke-width="2" d="M101 149.4Q102.6 153 104.4 152.4M143 146.4Q141.6 150.4 139.6 149.8"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #7aa2f7)"/>
+</svg>

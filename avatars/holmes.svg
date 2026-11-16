@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="sh-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="sh-eyes"><path d="M96 106Q105 100.5 114 105Q105 109.5 96 106ZM144 106Q135 100.5 126 105Q135 109.5 144 106Z"/></clipPath>
+    <clipPath id="sh-cap"><path d="M84 92C82 62 98 40 120 40C142 40 158 62 156 92Q120 84 84 92Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#sh-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 221B Baker Street: the wallpaper he shot VR into on the left, the mantelpiece with his violin and lens on the right. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #449dab) 15%, #12161a)"/>
+
+    <g>
+      <rect x="14" y="26" width="68" height="124" fill="#7a3a30"/>
+      <g fill="none" stroke="#86463a" stroke-width="1.4">
+        <path d="M14 36L36 26M14 56L44 26M14 76L64 26M14 96L82 28M14 116L82 48M14 136L82 68M30 132L82 84M50 132L82 104M70 132L82 120"/>
+        <path d="M82 36L60 26M82 56L52 26M82 76L32 26M82 96L14 28M82 116L14 48M82 136L14 68M66 132L14 84M46 132L14 104M26 132L14 120"/>
+      </g>
+      <path fill="#2a1f1a" d="M14 132H82V150H14Z"/>
+      <rect x="14" y="26" width="68" height="124" fill="none" stroke="#0a090b" stroke-width="3"/>
+      <path fill="none" stroke="#0a090b" stroke-width="2" d="M14 132H82"/>
+      <!-- the patriotic VR, in bullet holes -->
+      <g transform="translate(1 8)" fill="#120c09" stroke="#d6a676" stroke-width="1" stroke-opacity=".6">
+        <circle cx="20" cy="46" r="2.3"/><circle cx="23.2" cy="55" r="2.3"/><circle cx="26.5" cy="64" r="2.3"/><circle cx="29.8" cy="73" r="2.3"/><circle cx="33" cy="82" r="2.3"/><circle cx="36.2" cy="73" r="2.3"/><circle cx="39.5" cy="64" r="2.3"/><circle cx="42.8" cy="55" r="2.3"/><circle cx="46" cy="46" r="2.3"/><circle cx="53" cy="46" r="2.3"/><circle cx="53" cy="55" r="2.3"/><circle cx="53" cy="64" r="2.3"/><circle cx="53" cy="73" r="2.3"/><circle cx="53" cy="82" r="2.3"/><circle cx="60" cy="46" r="2.3"/><circle cx="66.5" cy="48.5" r="2.3"/><circle cx="69.5" cy="55" r="2.3"/><circle cx="66.5" cy="61.5" r="2.3"/><circle cx="60" cy="64" r="2.3"/><circle cx="64" cy="70.5" r="2.3"/><circle cx="68" cy="76.5" r="2.3"/><circle cx="71.5" cy="82.5" r="2.3"/>
+      </g>
+    </g>
+
+    <g>
+      <!-- the mantelpiece and the fire under it -->
+      <rect x="158" y="128" width="80" height="110" fill="#4a2e1d" stroke="#0a090b" stroke-width="3"/>
+      <rect x="176" y="150" width="62" height="88" fill="#140d0a" stroke="#0a090b" stroke-width="3"/>
+      <path fill="#d9692a" d="M184 238Q186 214 196 204Q196 218 204 210Q206 196 216 188Q216 206 228 214Q234 226 232 238Z"/>
+      <path fill="#f2b04a" d="M196 238Q198 224 206 218Q208 228 216 222Q220 230 222 238Z"/>
+      <rect x="154" y="122" width="84" height="9" rx="2" fill="#5e3c26" stroke="#0a090b" stroke-width="3"/>
+
+      <!-- his violin, leaning on the wall -->
+      <g transform="rotate(8 206 96)">
+        <path fill="#b25a28" stroke="#0a090b" stroke-width="2.5" d="M206 72C196 72 192 78 194 86Q198 92 196 96Q192 100 193 110C194 120 200 124 206 124C212 124 218 120 219 110Q220 100 216 96Q214 92 218 86C220 78 216 72 206 72Z"/>
+        <path fill="#8c401a" d="M212 74C218 78 219 84 215 90Q213 94 216 98Q220 104 218 112C216 120 212 123 206 124C212 118 214 108 211 100Q208 94 212 86Q214 80 212 74Z"/>
+        <path fill="none" stroke="#0a090b" stroke-width="1.6" d="M200 98Q198 102 201 106M212 98Q214 102 211 106"/>
+        <path fill="#17110c" stroke="#0a090b" stroke-width="1.5" d="M204 48H208V100L206 104L204 100Z"/>
+        <path fill="#b25a28" stroke="#0a090b" stroke-width="2" d="M203 48Q201 40 206 38Q211 38 210 44Q208 46 208 48Z"/>
+        <path fill="#3a2516" stroke="#0a090b" stroke-width="1.5" d="M200 112H212V116H200Z"/>
+      </g>
+
+      <!-- the lens, propped beside it -->
+      <path fill="none" stroke="#0a090b" stroke-width="6" d="M178 117L170 122"/>
+      <path fill="none" stroke="#5a3a24" stroke-width="3.4" d="M178 117L170 122"/>
+      <circle cx="184" cy="108" r="9.5" fill="#bcd6dc" fill-opacity=".55" stroke="#0a090b" stroke-width="2.5"/>
+      <circle cx="184" cy="108" r="7.2" fill="none" stroke="#c9a23f" stroke-width="2.2"/>
+      <path fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.6" d="M180 104Q182 102 185 102"/>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(0 -6) translate(120 240) scale(.93) translate(-120 -240)">
+
+      <!-- the Inverness cape, falling wide off the shoulders -->
+      <path fill="#6c6450" stroke="#0a090b" stroke-width="4" d="M30 275C34 232 58 202 96 188L108 178H132L144 188C182 202 206 232 210 275Z"/>
+      <path fill="#857c64" d="M42 275C46 240 62 214 88 198L72 275Z"/>
+      <path fill="#555040" d="M198 275C194 240 178 214 152 198L168 275Z"/>
+      <g fill="none" stroke-width="1.6">
+        <path stroke="#857c64" d="M150 214l3 1M166 230l3 1M156 246l3 1M180 248l3 1M172 262l3 1M60 252l3 1M54 266l3 1"/>
+        <path stroke="#555040" d="M74 222l3 1M86 238l3 1M66 238l3 1M92 256l3 1M78 262l3 1M184 266l3 1M162 254l3 1"/>
+      </g>
+
+      <!-- neck, a high white collar, a dark cravat -->
+      <path fill="#ecd0b8" stroke="#0a090b" stroke-width="3.5" d="M106 146V184H134V146Z"/>
+      <path fill="#d6b49c" d="M107.8 148Q120 168 132.2 148V162Q120 178 107.8 162Z"/>
+      <path fill="#f2f0ea" stroke="#0a090b" stroke-width="3" d="M102 178L120 240L138 178Z"/>
+      <path fill="#f2f0ea" stroke="#0a090b" stroke-width="3" d="M106 168L100 186L118 192L120 182Z"/>
+      <path fill="#f2f0ea" stroke="#0a090b" stroke-width="3" d="M134 168L140 186L122 192L120 182Z"/>
+      <path fill="#2c2733" stroke="#0a090b" stroke-width="2.5" d="M113 188H127L124 200L128 222L120 230L112 222L116 200Z"/>
+
+      <!-- the cape's standing collar, turned up against the weather -->
+      <path fill="#7a7259" stroke="#0a090b" stroke-width="3" d="M104 172L84 182L76 214L94 210L106 230L114 196Z"/>
+      <path fill="#6e6650" stroke="#0a090b" stroke-width="3" d="M136 172L156 182L164 214L146 210L134 230L126 196Z"/>
+
+      <!-- ears -->
+      <path fill="#e6c4aa" stroke="#0a090b" stroke-width="3.5" d="M92 98Q80 96 81 108Q83 121 93 120Z"/>
+      <path fill="#d9b49a" stroke="#0a090b" stroke-width="3.5" d="M148 98Q160 96 159 108Q157 121 147 120Z"/>
+
+      <!-- face: long, lean and pale, the cheeks hollow under high bones -->
+      <path fill="#f0d6c0" stroke="#0a090b" stroke-width="4" d="M91 102C91 74 104 62 120 62C136 62 149 74 149 102C149 126 145 144 136 156Q128 166 120 166Q112 166 104 156C95 144 91 126 91 102Z"/>
+      <path fill="#dcbaa2" d="M149 102C149 126 145 144 136 156Q128 166 120 166C133 155 142 130 142 100C142 86 138 77 132 70C144 74 149 86 149 102Z"/>
+      <path fill="#dcbaa2" d="M95 120Q99 138 109 147Q98 143 94 130Z"/>
+      <path fill="#d2ae95" d="M145 120Q141 138 131 147Q142 143 146 130Z"/>
+
+      <!-- short dark hair at the temples -->
+      <path fill="#2a221c" d="M91 90Q91 100 93 108L97 106Q95 98 98 90Z"/>
+      <path fill="#2a221c" d="M149 90Q149 100 147 108L143 106Q145 98 142 90Z"/>
+
+      <!-- the deerstalker: six panels of tweed, a peak front, the ear flaps tied up over the crown -->
+      <path fill="#a08e6a" stroke="#0a090b" stroke-width="3.5" d="M84 92C82 62 98 40 120 40C142 40 158 62 156 92Q120 84 84 92Z"/>
+      <g clip-path="url(#sh-cap)">
+        <path fill="#7f6f50" d="M156 92C158 62 142 40 120 40C136 46 146 62 146 90Z"/>
+        <g fill="none" stroke="#7f6f50" stroke-width="1.4" stroke-opacity=".7">
+          <path d="M80 52H160M80 60H160M80 68H160M80 76H160M80 84H160"/>
+          <path d="M92 38V96M100 38V96M108 38V96M116 38V96M124 38V96M132 38V96M140 38V96M148 38V96"/>
+        </g>
+        <g fill="none" stroke="#5e5139" stroke-width="2.2" stroke-opacity=".75">
+          <path d="M80 56H160M80 72H160M80 88H160M96 38V96M112 38V96M128 38V96M144 38V96"/>
+        </g>
+        <path fill="none" stroke="#3a2f22" stroke-width="2" d="M120 41V88M108 42Q100 62 102 89M132 42Q140 62 138 89"/>
+        <path fill="none" stroke="#c4b28c" stroke-width="2.6" d="M100 52Q108 44 118 43"/>
+      </g>
+      <path fill="#94825f" stroke="#0a090b" stroke-width="3" d="M83 93C78 76 82 60 95 50C97 64 99 78 97 91Z"/>
+      <path fill="#7f6f50" stroke="#0a090b" stroke-width="3" d="M157 93C162 76 158 60 145 50C143 64 141 78 143 91Z"/>
+      <path fill="none" stroke="#1c1712" stroke-width="2.2" d="M95 50Q106 42 117 42M145 50Q134 42 123 42"/>
+      <path fill="none" stroke="#1c1712" stroke-width="2.4" d="M121 43Q129 49 131 60M120 43Q124 52 123 64"/>
+      <path fill="#1c1712" stroke="#0a090b" stroke-width="1.6" d="M120 42L112 36Q109 41 112 45ZM120 42L128 36Q131 41 128 45Z"/>
+      <circle cx="120" cy="42" r="2.4" fill="#1c1712"/>
+      <!-- the front peak -->
+      <path fill="#dcbaa2" d="M93 100Q120 91 147 100V104Q120 96 93 104Z"/>
+      <path fill="#94825f" stroke="#0a090b" stroke-width="3" d="M86 89Q120 80 154 89Q157 97 149 101Q120 90 91 101Q83 97 86 89Z"/>
+      <path fill="#7f6f50" d="M88 95Q120 86 152 95Q151 99 149 101Q120 90 91 101Q88 99 88 95Z"/>
+      <path fill="none" stroke="#c4b28c" stroke-width="2" d="M96 88.5Q120 83.5 142 87.5"/>
+
+      <!-- deep-set grey eyes under straight brows, fixed on something you missed -->
+      <path fill="#dcbaa2" d="M93 102Q105 96 116 101V106Q105 99 94 106Z"/>
+      <path fill="#d2ae95" d="M147 102Q135 96 124 101V106Q135 99 146 106Z"/>
+      <path fill="#fff" d="M96 106Q105 100.5 114 105Q105 109.5 96 106ZM144 106Q135 100.5 126 105Q135 109.5 144 106Z"/>
+      <g clip-path="url(#sh-eyes)">
+        <circle cx="106" cy="104.8" r="4.7" fill="#6b7a82"/><circle cx="134" cy="104.8" r="4.7" fill="#6b7a82"/>
+        <circle cx="106" cy="104.8" r="2.3" fill="#0a090b"/><circle cx="134" cy="104.8" r="2.3" fill="#0a090b"/>
+        <circle cx="107.4" cy="103.6" r="1" fill="#fff"/><circle cx="135.4" cy="103.6" r="1" fill="#fff"/>
+      </g>
+      <path fill="none" stroke="#0a090b" stroke-width="3.2" d="M96 106Q105 100.5 114 105M144 106Q135 100.5 126 105"/>
+      <path fill="none" stroke="#c99f86" stroke-width="1.6" d="M97 102.4Q105 99 113 101.8M143 102.4Q135 99 127 101.8"/>
+      <path fill="none" stroke="#0a090b" stroke-width="1.4" d="M96 106Q105 109.5 114 105M144 106Q135 109.5 126 105"/>
+      <path fill="none" stroke="#2a221c" stroke-width="4.2" d="M92 98.5Q104 96 116.5 101.5M148 98.5Q136 96 123.5 101.5"/>
+
+      <!-- the long hawk nose, lines beside a thin set mouth -->
+      <path fill="#dcbaa2" d="M122 104Q125 110 127 115Q129 122 127 129Q124 122 123 114Z"/>
+      <path fill="#f8e6d6" d="M118.6 106H120.8L122.6 115L120 121L118.8 114Z"/>
+      <path fill="none" stroke="#c99f86" stroke-width="2.8" d="M122 103.5Q124.5 110 127 115Q129 122 127 128.5"/>
+      <path fill="none" stroke="#b8896e" stroke-width="2.6" d="M127 128.5Q125 135.5 120 136Q116 135.6 115 131"/>
+      <path fill="none" stroke="#c99f86" stroke-width="1.6" d="M127 128.5Q129.4 129.2 129.2 131.2M115 131Q112.8 130.2 113.6 128"/>
+      <path fill="none" stroke="#d2ae95" stroke-width="1.8" d="M110 131Q106 136 106 142M132 131Q136 136 135 142"/>
+      <path fill="none" stroke="#8a5a4a" stroke-width="2.6" d="M110 144.4Q120 145.6 130 144.4"/>
+      <path fill="none" stroke="#d2ae95" stroke-width="1.8" d="M114 151Q120 152.4 126 151"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #449dab)"/>
+</svg>

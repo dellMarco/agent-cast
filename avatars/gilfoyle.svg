@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="gf-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#gf-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- the room: Anton's rack on the left, a terminal on the right. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #449dab) 18%, #0f141c)"/>
+    <g>
+      <rect x="18" y="30" width="66" height="190" rx="6" fill="#222c39" stroke="#0b0f15" stroke-width="3"/>
+      <g fill="#2e3b4c" stroke="#0b0f15" stroke-width="2">
+        <rect x="25" y="38" width="52" height="22" rx="3"/>
+        <rect x="25" y="65" width="52" height="22" rx="3"/>
+        <rect x="25" y="92" width="52" height="22" rx="3"/>
+        <rect x="25" y="119" width="52" height="22" rx="3"/>
+        <rect x="25" y="146" width="52" height="22" rx="3"/>
+        <rect x="25" y="173" width="52" height="22" rx="3"/>
+      </g>
+      <text x="39" y="53" font-family="monospace" font-size="9" font-weight="700" fill="#c9d4e3" letter-spacing=".6">ANTON</text>
+      <g>
+        <circle cx="32" cy="49" r="2.6" fill="#ff6b5e"/>
+        <circle cx="32" cy="76" r="2.6" fill="#7ee787"/><circle cx="40" cy="76" r="2.6" fill="#7ee787"/><circle cx="48" cy="76" r="2.6" fill="#ffb454"/>
+        <circle cx="32" cy="103" r="2.6" fill="#7ee787"/><circle cx="40" cy="103" r="2.6" fill="#7ee787"/><circle cx="48" cy="103" r="2.6" fill="#7ee787"/>
+        <circle cx="32" cy="130" r="2.6" fill="#ffb454"/><circle cx="40" cy="130" r="2.6" fill="#7ee787"/>
+        <circle cx="32" cy="157" r="2.6" fill="#7ee787"/><circle cx="40" cy="157" r="2.6" fill="#ff6b5e"/>
+        <circle cx="32" cy="184" r="2.6" fill="#7ee787"/><circle cx="40" cy="184" r="2.6" fill="#7ee787"/>
+      </g>
+    </g>
+    <g>
+      <rect x="164" y="30" width="60" height="96" rx="6" fill="#0a1118" stroke="#0b0f15" stroke-width="3"/>
+      <g stroke-width="3.4" fill="none">
+        <path stroke="#7ee787" d="M172 42h20M196 42h12"/>
+        <path stroke="#4fae64" d="M172 52h30"/>
+        <path stroke="#7ee787" d="M178 62h24M206 62h10"/>
+        <path stroke="#ff6b5e" d="M178 72h16"/>
+        <path stroke="#4fae64" d="M172 82h28"/>
+        <path stroke="#7ee787" d="M178 92h14M196 92h20"/>
+        <path stroke="#4fae64" d="M172 102h22"/>
+        <path stroke="#c9f7d4" d="M172 112h8"/>
+      </g>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(120 240) scale(.93) translate(-120 -240)">
+    <!-- long hair behind the neck -->
+    <path fill="#1c171b" stroke="#0b0a0f" stroke-width="4" d="M74 112C70 68 94 44 120 44C146 44 170 68 166 112C168 142 172 166 176 190L148 196H92L64 190C68 166 72 142 74 112Z"/>
+
+    <!-- black jacket over a black tee: the whole wardrobe -->
+    <path fill="#2b2e39" stroke="#0b0a0f" stroke-width="4" d="M28 244C30 204 52 182 90 172L150 172C188 182 210 204 212 244Z"/>
+    <path fill="#3a3e4c" d="M38 244C40 214 56 194 82 184L72 244Z"/>
+    <path fill="#22242d" d="M202 244C200 214 184 194 158 184L168 244Z"/>
+    <path fill="#13141a" stroke="#0b0a0f" stroke-width="4" d="M94 172Q120 194 146 172L156 244H84Z"/>
+    <path fill="none" stroke="#0b0a0f" stroke-width="3" d="M70 206L76 244M170 206L164 244"/>
+    <path fill="none" stroke="#7ee787" stroke-opacity=".5" stroke-width="2.5" d="M206 218Q200 196 176 184"/>
+
+    <!-- neck, in shadow under the beard -->
+    <path fill="#c79f82" stroke="#0b0a0f" stroke-width="4" d="M100 146V176Q120 192 140 176V146Z"/>
+
+    <!-- face: pale, indoor -->
+    <path fill="#ecc9ac" stroke="#0b0a0f" stroke-width="4" d="M84 104C84 76 100 62 120 62C140 62 156 76 156 104C156 134 144 162 120 162C96 162 84 134 84 104Z"/>
+    <path fill="#dcb595" d="M156 104C156 134 144 162 120 162C136 150 146 128 146 100C146 84 140 74 132 66C146 70 156 84 156 104Z"/>
+
+    <!-- beard and moustache -->
+    <path fill="#241d21" stroke="#0b0a0f" stroke-width="3.5" d="M87 120C92 130 100 131 108 126C114 122 126 122 132 126C140 131 148 130 153 120C156 146 142 168 120 168C98 168 84 146 87 120Z"/>
+    <path fill="none" stroke="#4a3f46" stroke-width="2" d="M97 144l3 6M108 150l1 8M120 152v10M132 150l-1 8M143 144l-3 6"/>
+    <!-- a flat mouth: nothing here impresses him -->
+    <path fill="#c58873" stroke="#0b0a0f" stroke-width="2.5" d="M111 137Q120 134 129 137Q120 141 111 137Z"/>
+
+    <!-- nose -->
+    <path fill="none" stroke="#b98d6e" stroke-width="3" d="M121 100L116 116Q120 120 126 117"/>
+
+    <!-- half-lidded eyes, one brow up -->
+    <path fill="#fff" stroke="#0b0a0f" stroke-width="2.5" d="M91 103Q102 93 114 103Q102 111 91 103Z"/>
+    <path fill="#fff" stroke="#0b0a0f" stroke-width="2.5" d="M126 103Q138 93 149 103Q138 111 126 103Z"/>
+    <circle cx="103" cy="103" r="5.4" fill="#3b2a21"/><circle cx="138" cy="103" r="5.4" fill="#3b2a21"/>
+    <circle cx="103" cy="103" r="2.5" fill="#0b0a0f"/><circle cx="138" cy="103" r="2.5" fill="#0b0a0f"/>
+    <circle cx="105.2" cy="101.6" r="1.4" fill="#fff"/><circle cx="140.2" cy="101.6" r="1.4" fill="#fff"/>
+    <path fill="#e3bd9e" d="M90 103Q102 91 115 103Q102 97.5 90 103Z"/><path fill="none" stroke="#0b0a0f" stroke-width="2.6" d="M90 103Q102 97.5 115 103"/>
+    <path fill="#e3bd9e" d="M125 103Q138 91 150 103Q138 97.5 125 103Z"/><path fill="none" stroke="#0b0a0f" stroke-width="2.6" d="M125 103Q138 97.5 150 103"/>
+    <path fill="none" stroke="#c49c7c" stroke-width="2.2" d="M96 112Q103 114.5 110 112M131 112Q138 114.5 145 112"/>
+    <path fill="none" stroke="#1c171b" stroke-width="5" d="M91 86Q103 81 115 86"/>
+    <path fill="none" stroke="#1c171b" stroke-width="5" d="M125 85Q138 75 150 83"/>
+
+    <!-- his glasses: slim square frames, set apart with a bridge across the nose -->
+    <path fill="none" stroke="#141218" stroke-width="2.6" d="M87 97.5L83 98.5M153 97.5L157 98.5"/>
+    <g fill="#fff" fill-opacity=".08" stroke="#141218" stroke-width="2.4">
+      <rect x="87" y="93" width="28" height="21" rx="3.5"/>
+      <rect x="125" y="93" width="28" height="21" rx="3.5"/>
+    </g>
+    <path fill="none" stroke="#141218" stroke-width="2.6" d="M115 98Q120 94 125 98"/>
+    <path fill="none" stroke="#5a5660" stroke-width="1" d="M91 92.2H111M129 92.2H149"/>
+    <path fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2.2" d="M90.5 100.5L95 96"/>
+    <path fill="none" stroke="#7ee787" stroke-opacity=".42" stroke-width="2.2" d="M145.5 111.5L150 106"/>
+
+    <!-- centre-parted hair over the shoulders -->
+    <g id="gf-lock">
+      <path fill="#2a2227" stroke="#0b0a0f" stroke-width="4" d="M121 48C94 46 72 66 70 102C68 136 64 168 56 198C70 204 82 202 92 192C86 166 84 134 85 110C88 88 106 70 121 58Z"/>
+      <path fill="none" stroke="#54474f" stroke-width="2.5" d="M106 60C88 68 79 86 77 110C75 136 74 164 68 190"/>
+    </g>
+    <g transform="translate(240 0) scale(-1 1)">
+      <path fill="#2a2227" stroke="#0b0a0f" stroke-width="4" d="M121 48C94 46 72 66 70 102C68 136 64 168 56 198C70 204 82 202 92 192C86 166 84 134 85 110C88 88 106 70 121 58Z"/>
+      <path fill="none" stroke="#54474f" stroke-width="2.5" d="M108 60C90 70 80 88 78 112C76 136 76 160 71 188"/>
+    </g>
+
+    <!-- the only jewellery he would wear -->
+    <path fill="none" stroke="#b9c0cc" stroke-width="2" d="M104 182L120 200L136 182"/>
+    <circle cx="120" cy="208" r="8" fill="#13141a" stroke="#d8dde6" stroke-width="2"/>
+    <path fill="none" stroke="#d8dde6" stroke-width="1.5" d="M120 215.2L115.8 202.2L126.9 210.2H113.1L124.2 202.2Z"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #449dab)"/>
+</svg>

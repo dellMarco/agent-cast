@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="gl-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#gl-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- the chamber wall from the game: big blue-grey panels on a slant. The theme's tone stays as a thin wash, and on the edge. -->
+    <rect x="8" y="8" width="224" height="224" fill="#25424d"/>
+    <g>
+      <path fill="#305664" d="M83 90L165 82L161 170L75 175Z"/>
+      <path fill="#2a4b58" d="M165 82L232 76V164L161 170Z"/>
+      <path fill="#274652" d="M75 175L161 170L160 232H70Z"/>
+      <path fill="#2e515e" d="M161 170L232 164V232H160Z"/>
+      <path fill="#335a69" d="M170 8H232V76L165 82Z"/>
+      <path fill="#2b4c59" d="M8 96L83 90L75 175L8 180Z"/>
+      <path fill="#284853" d="M8 180L75 175L70 232H8Z"/>
+    </g>
+    <path fill="none" stroke="#15303a" stroke-width="3.5" d="M92 8L70 232M170 8L160 232M8 96L232 76M8 180L232 164"/>
+    <path fill="none" stroke="#44717f" stroke-width="1.4" d="M172.5 8L162.5 232M8 98.5L232 78.5M8 182.5L232 166.5"/>
+    <rect x="8" y="8" width="224" height="224" style="fill:var(--c, #9ece6a);fill-opacity:.05"/>
+
+
+    <g transform="translate(-30 -20) scale(.92) translate(-8 -8)">
+    <!-- the ring assembly she hangs from: dark, clamped, one orange light band -->
+    <g>
+      <circle cx="64" cy="50" r="62" fill="#14161a" stroke="#07090d" stroke-width="4"/>
+      <circle cx="64" cy="50" r="47" fill="#0a0b0e" stroke="#5e6168" stroke-width="8"/>
+      <path fill="none" stroke="#f08a24" stroke-width="5" d="M100.0 80.2A47 47 0 0 1 23.3 73.5"/>
+      <rect x="-14.0" y="-9.0" width="28" height="18" rx="2.5" fill="#26282d" stroke="#07090d" stroke-width="3" transform="translate(0.0 52.2) rotate(268)"/>
+      <rect x="-14.0" y="-9.0" width="28" height="18" rx="2.5" fill="#26282d" stroke="#07090d" stroke-width="3" transform="translate(10.9 85.8) rotate(236)"/>
+      <rect x="-14.0" y="-9.0" width="28" height="18" rx="2.5" fill="#26282d" stroke="#07090d" stroke-width="3" transform="translate(38.0 108.5) rotate(204)"/>
+      <rect x="-14.0" y="-9.0" width="28" height="18" rx="2.5" fill="#26282d" stroke="#07090d" stroke-width="3" transform="translate(72.9 113.4) rotate(172)"/>
+      <rect x="-14.0" y="-9.0" width="28" height="18" rx="2.5" fill="#26282d" stroke="#07090d" stroke-width="3" transform="translate(105.1 99.0) rotate(140)"/>
+      <rect x="-14.0" y="-9.0" width="28" height="18" rx="2.5" fill="#26282d" stroke="#07090d" stroke-width="3" transform="translate(124.9 69.8) rotate(108)"/>
+      <circle cx="82" cy="62" r="23" fill="#23252a" stroke="#07090d" stroke-width="3"/>
+      <circle cx="82" cy="62" r="16" fill="none" stroke="#3c3f46" stroke-width="2.4"/>
+      <path fill="none" stroke="#e0392e" stroke-width="2.4" d="M75 57h10M78 62h12M75 67h8"/>
+      <circle cx="34" cy="86" r="2" fill="#e0392e"/><circle cx="118" cy="82" r="2" fill="#e0392e"/>
+      <path fill="none" stroke="#0a0b0e" stroke-width="3" d="M14 58C14 96 42 118 84 118"/>
+    </g>
+
+    <!-- the wide curved shell, ivory and cracked, in two overlapping plates -->
+    <path fill="#a9a391" stroke="#07090d" stroke-width="4" d="M40 128C58 186 112 214 148 202C166 196 176 182 178 168L150 150C140 172 96 176 40 128Z"/>
+    <path fill="#dcd7c6" stroke="#07090d" stroke-width="4" d="M30 104C40 160 96 196 134 184C150 178 160 164 162 148L130 112C124 132 112 142 96 140C78 138 66 122 62 96Z"/>
+    <path fill="#c2bcaa" d="M56 142C76 168 108 186 134 184C150 178 160 164 162 148L154 140C150 160 136 174 116 174C94 174 72 160 56 142Z"/>
+    <g fill="none" stroke="#8f8a7a" stroke-width="1.5">
+      <path d="M48 124L60 132L56 144M82 150L92 146L100 158M118 156L126 150M128 164L140 158L144 146M70 112L78 120"/>
+    </g>
+    <path fill="#14161a" stroke="#07090d" stroke-width="2" d="M112 190Q124 184 134 190Q130 200 118 198Z"/>
+
+    <!-- the black neck: blocks, stripes, a piston pair -->
+    <path fill="#26282d" stroke="#07090d" stroke-width="3.5" d="M118 88L152 72L176 100L146 122Z"/>
+    <path fill="#1b1d21" stroke="#07090d" stroke-width="3.5" d="M122 106L146 122L166 150L140 164L116 134Z"/>
+    <path fill="none" stroke="#454a53" stroke-width="3" d="M132 92L158 86M136 100L164 94M130 124L150 146M138 118L158 142"/>
+    <circle cx="140" cy="84" r="2" fill="#e0392e"/><circle cx="152" cy="136" r="2" fill="#e0392e"/>
+    <g fill="none">
+      <path stroke="#07090d" stroke-width="7" d="M150 112L176 124M146 146L176 156"/>
+      <path stroke="#9aa0a8" stroke-width="3.6" d="M150 112L176 124M146 146L176 156"/>
+    </g>
+
+    <!-- the head: a capsule, open at the back to the gears, a black slot in front with one small eye -->
+    <g transform="rotate(7 196 138)">
+      <ellipse cx="168" cy="138" rx="14" ry="50" fill="#26282d" stroke="#07090d" stroke-width="3.5"/>
+      <circle cx="167" cy="138" r="15" fill="#7d838c" stroke="#07090d" stroke-width="3"/>
+      <circle cx="167" cy="138" r="15" fill="none" stroke="#b4b9c0" stroke-width="3" stroke-dasharray="3 5" stroke-linecap="butt"/>
+      <circle cx="167" cy="138" r="6" fill="#23252a" stroke="#07090d" stroke-width="2"/>
+      <circle cx="166" cy="104" r="4.5" fill="#7d838c" stroke="#07090d" stroke-width="2"/>
+      <circle cx="166" cy="172" r="4.5" fill="#7d838c" stroke="#07090d" stroke-width="2"/>
+      <path fill="#dcd7c6" stroke="#07090d" stroke-width="4" d="M168 88C186 76 216 82 224 104C232 126 230 160 218 178C208 194 182 192 168 188C182 164 184 114 168 88Z"/>
+      <path fill="#c2bcaa" d="M224 104C232 126 230 160 218 178C208 194 182 192 168 188C176 188 200 188 208 172C220 150 222 122 216 92Q222 96 224 104Z"/>
+      <path fill="none" stroke="#8f8a7a" stroke-width="1.5" d="M182 94L188 102M214 170L206 176M186 176L194 170"/>
+      <path fill="#0a0b0e" stroke="#07090d" stroke-width="3" d="M196 108Q208 102 213 112Q220 136 212 164Q206 174 195 168Q190 138 196 108Z"/>
+      <circle cx="205" cy="124" r="10" fill="#f2b92a" fill-opacity=".25"/>
+      <circle cx="205" cy="124" r="6.5" fill="#ffd84a"/>
+      <circle cx="205" cy="124" r="3.4" fill="#fff6c8"/>
+      <circle cx="203" cy="150" r="1.8" fill="#e0392e"/>
+    </g>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #9ece6a)"/>
+</svg>

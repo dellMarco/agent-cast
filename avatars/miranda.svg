@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="mp-hair"><path d="M76.0 114.0Q72.5 111.3 70.6 105.7L72.7 102.5Q69.9 99.0 68.7 93.1L70.7 90.7Q67.2 86.6 66.5 80.7L70.0 78.7Q68.2 74.1 68.7 68.2L71.5 66.9Q70.4 61.9 72.2 56.2L75.5 55.7Q76.2 50.9 79.3 45.8L82.3 45.8Q83.5 40.8 88.1 36.9L91.9 38.6Q94.6 34.9 100.0 32.2L102.8 33.9Q106.2 30.3 112.0 28.6L114.4 31.1Q118.6 28.7 124.5 28.0L126.3 30.3Q131.2 27.6 137.2 28.0L138.2 31.7Q143.2 30.9 149.0 32.5L149.5 35.4Q154.5 35.9 159.4 39.4L158.9 42.9Q162.8 45.1 166.3 50.0L165.4 53.0Q169.4 55.6 171.4 61.2L168.6 64.5Q171.0 68.1 171.5 74.1L169.0 76.5Q171.5 80.7 171.5 86.7L168.4 88.4Q169.7 93.1 168.9 99.0L166.2 100.2Q167.6 106.6 165.8 113.7L162.0 114.0Q161 106 160 98Q156 92 151 94C150 84 146 76 140 72C130 66 112 64 102 70C94 74 90 84 89 94Q83 92 79 98Q77 106 76 114Z"/></clipPath>
+    <clipPath id="mp-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="mp-eyes"><path d="M95 104.5Q105 99.8 115 103.5Q105 109 95 104.5ZM145 104.5Q135 99.8 125 103.5Q135 109 145 104.5Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#mp-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Runway's office: the cover proofs she has marked up on the left, the issue on the right, the glass desk in front. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #ad8ee6) 16%, #15111a)"/>
+
+    <g>
+      <rect x="14" y="30" width="70" height="114" rx="2" fill="#e9e8ee" stroke="#0a080c" stroke-width="3"/>
+      <g stroke="#0a080c" stroke-width="1.6">
+        <rect x="20" y="36" width="27" height="34" fill="#f8f7f4"/><rect x="51" y="36" width="27" height="34" fill="#f8f7f4"/>
+        <rect x="20" y="74" width="27" height="34" fill="#f8f7f4"/><rect x="51" y="74" width="27" height="34" fill="#f8f7f4"/>
+        <rect x="20" y="112" width="27" height="34" fill="#f8f7f4"/><rect x="51" y="112" width="27" height="34" fill="#f8f7f4"/>
+      </g>
+      <g fill="none" stroke="#1d1a22" stroke-width="2.4"><path d="M24 41h19M55 41h19M24 79h19M55 79h19M24 117h19M55 117h19"/></g>
+      <g fill="#6f8fb0"><path d="M30 68Q33 50 33.5 48Q37 50 38 68Z"/><path d="M61 106Q64 88 64.5 86Q68 88 69 106Z"/><path d="M61 144Q64 126 64.5 124Q68 126 69 144Z"/></g>
+      <g fill="#b05a6a"><path d="M61 68Q64 50 64.5 48Q68 50 69 68Z"/><path d="M30 106Q33 88 33.5 86Q37 88 38 106Z"/><path d="M30 144Q33 126 33.5 124Q37 126 38 144Z"/></g>
+      <g fill="none" stroke="#d8312b" stroke-width="2.6">
+        <path d="M22 106L45 76M51 68L76 38"/>
+        <ellipse cx="64.5" cy="91" rx="15" ry="18.5" transform="rotate(-8 64.5 91)"/>
+        <path d="M22 144L45 114"/>
+      </g>
+    </g>
+
+    <g>
+      <rect x="156" y="26" width="72" height="118" fill="#d9d6de" stroke="#0a080c" stroke-width="3"/>
+      <rect x="162" y="32" width="60" height="106" fill="#f7f5f0" stroke="#0a080c" stroke-width="2"/>
+      <path fill="#c43a3f" d="M180 138Q186 96 192 90Q198 96 204 138Z"/>
+      <circle cx="192" cy="82" r="6" fill="#e9c3a8"/>
+      <path fill="#1d1a22" d="M186 80Q188 72 194 73Q199 76 198 82Q196 77 192 77Q188 77 186 80Z"/>
+      <text x="192" y="52" text-anchor="middle" textLength="54" lengthAdjust="spacingAndGlyphs" font-family="Didot, 'Bodoni 72', 'Playfair Display', 'DejaVu Serif', Georgia, serif" font-size="15" font-weight="700" fill="#15111a">RUNWAY</text>
+      <path fill="none" stroke="#9a96a0" stroke-width="1.6" d="M166 60h18M166 65h12M203 110h15M206 115h12"/>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(0 -8) translate(120 240) scale(.93) translate(-120 -240)">
+
+      <!-- charcoal coat, sharp shoulders, a wide collar standing up at the back -->
+      <path fill="#2a2a32" stroke="#0a080c" stroke-width="4" d="M30 275V242C34 206 56 192 92 184L106 176H134L148 184C184 192 206 206 210 242V275Z"/>
+      <path fill="#3a3a44" d="M42 275V242C46 218 60 204 84 194L70 275Z"/>
+      <path fill="#202027" d="M198 275V242C194 218 180 204 156 194L170 275Z"/>
+
+      <!-- neck, and a black top under the coat for the chains to lie on -->
+      <path fill="#efcdb6" stroke="#0a080c" stroke-width="3.5" d="M107 144V180Q120 188 133 180V144Z"/>
+      <path fill="#dcb39b" d="M108.8 146Q120 166 131.2 146V160Q120 176 108.8 160Z"/>
+      <path fill="#19181e" stroke="#0a080c" stroke-width="3" d="M90 184Q104 176 108 178Q120 190 132 178Q136 176 150 184L124 275H116Z"/>
+
+      <!-- statement jewellery as in the film: long gold chains, layered -->
+      <path fill="none" stroke="#0a080c" stroke-width="4.8" d="M102 186Q120 262 138 186"/><path fill="none" stroke="#e2b24c" stroke-width="2.6" d="M102 186Q120 262 138 186"/><path fill="none" stroke="#9a7228" stroke-width="2.6" stroke-linecap="butt" stroke-dasharray="2.2 2.6" d="M102 186Q120 262 138 186"/><path fill="none" stroke="#0a080c" stroke-width="4.8" d="M105 184Q120 248 135 184"/><path fill="none" stroke="#e2b24c" stroke-width="2.6" d="M105 184Q120 248 135 184"/><path fill="none" stroke="#9a7228" stroke-width="2.6" stroke-linecap="butt" stroke-dasharray="2.2 2.6" d="M105 184Q120 248 135 184"/><path fill="none" stroke="#0a080c" stroke-width="4.8" d="M108 182Q120 218 132 182"/><path fill="none" stroke="#e2b24c" stroke-width="2.6" d="M108 182Q120 218 132 182"/><path fill="none" stroke="#9a7228" stroke-width="2.6" stroke-linecap="butt" stroke-dasharray="2.2 2.6" d="M108 182Q120 218 132 182"/>
+
+      <!-- wide collar and lapels -->
+      <path fill="#33333c" stroke="#0a080c" stroke-width="3" d="M106 170L84 180L72 206L84 212L76 224L116 275H122L100 214Z"/>
+      <path fill="#2e2e37" stroke="#0a080c" stroke-width="3" d="M134 170L156 180L168 206L156 212L164 224L124 275H118L140 214Z"/>
+
+      <!-- ears, left bare by the short sides -->
+      <path fill="#efcdb6" stroke="#0a080c" stroke-width="3.5" d="M90 98Q79 96 80 108Q82 121 92 121Z"/>
+      <path fill="#e6c0aa" stroke="#0a080c" stroke-width="3.5" d="M150 98Q161 96 160 108Q158 121 148 121Z"/>
+      <path fill="none" stroke="#dcb39b" stroke-width="2" d="M87 103Q84 108 87 115M153 103Q156 108 153 115"/>
+
+      <!-- face: Streep's oval, high cheekbones, a long fine jaw -->
+      <path fill="#f4d6c2" stroke="#0a080c" stroke-width="4" d="M89 102C89 74 103 60 120 60C137 60 151 74 151 102C151 124 145 142 133 154Q127 160 120 160Q113 160 107 154C95 142 89 124 89 102Z"/>
+      <path fill="#e6c0aa" d="M151 102C151 124 145 142 133 154Q127 160 120 160C134 150 143 130 143 100C143 86 138 76 131 68C145 72 151 86 151 102Z"/>
+      <ellipse cx="100" cy="122" rx="7" ry="4.4" fill="#e79a8a" fill-opacity=".18"/>
+      <ellipse cx="140" cy="122" rx="7" ry="4.4" fill="#e79a8a" fill-opacity=".18"/>
+
+      <!-- the silver crop from the film: short and feathered, lifted high off the forehead and swept back, tucked behind the ears -->
+      <path fill="#eceef3" d="M76.0 114.0Q72.5 111.3 70.6 105.7L72.7 102.5Q69.9 99.0 68.7 93.1L70.7 90.7Q67.2 86.6 66.5 80.7L70.0 78.7Q68.2 74.1 68.7 68.2L71.5 66.9Q70.4 61.9 72.2 56.2L75.5 55.7Q76.2 50.9 79.3 45.8L82.3 45.8Q83.5 40.8 88.1 36.9L91.9 38.6Q94.6 34.9 100.0 32.2L102.8 33.9Q106.2 30.3 112.0 28.6L114.4 31.1Q118.6 28.7 124.5 28.0L126.3 30.3Q131.2 27.6 137.2 28.0L138.2 31.7Q143.2 30.9 149.0 32.5L149.5 35.4Q154.5 35.9 159.4 39.4L158.9 42.9Q162.8 45.1 166.3 50.0L165.4 53.0Q169.4 55.6 171.4 61.2L168.6 64.5Q171.0 68.1 171.5 74.1L169.0 76.5Q171.5 80.7 171.5 86.7L168.4 88.4Q169.7 93.1 168.9 99.0L166.2 100.2Q167.6 106.6 165.8 113.7L162.0 114.0Q161 106 160 98Q156 92 151 94C150 84 146 76 140 72C130 66 112 64 102 70C94 74 90 84 89 94Q83 92 79 98Q77 106 76 114Z"/>
+      <g clip-path="url(#mp-hair)">
+        <path fill="#c3c6d1" d="M146 18Q182 40 174 120H156Q170 70 140 22Z"/>
+        <path fill="#c3c6d1" d="M64 60Q72 92 84 120H66Z"/>
+        <g fill="none" stroke="#a6a9b7" stroke-width="2">
+          <path d="M100 68Q104 56 114 48M112 64Q118 52 130 46M126 64Q134 54 146 50M92 80Q90 68 96 58M140 70Q150 64 156 56"/>
+          <path d="M84 66Q86 54 94 46M146 40Q156 44 161 53M108 42Q120 37 134 39M78 100Q75 92 79 84M163 98Q165 90 161 82"/>
+        </g>
+        <path fill="none" stroke="#ffffff" stroke-width="3.2" d="M90 48C98 40 110 36 124 35"/>
+      </g>
+      <path fill="none" stroke="#0a080c" stroke-width="3.5" d="M76.0 114.0Q72.5 111.3 70.6 105.7L72.7 102.5Q69.9 99.0 68.7 93.1L70.7 90.7Q67.2 86.6 66.5 80.7L70.0 78.7Q68.2 74.1 68.7 68.2L71.5 66.9Q70.4 61.9 72.2 56.2L75.5 55.7Q76.2 50.9 79.3 45.8L82.3 45.8Q83.5 40.8 88.1 36.9L91.9 38.6Q94.6 34.9 100.0 32.2L102.8 33.9Q106.2 30.3 112.0 28.6L114.4 31.1Q118.6 28.7 124.5 28.0L126.3 30.3Q131.2 27.6 137.2 28.0L138.2 31.7Q143.2 30.9 149.0 32.5L149.5 35.4Q154.5 35.9 159.4 39.4L158.9 42.9Q162.8 45.1 166.3 50.0L165.4 53.0Q169.4 55.6 171.4 61.2L168.6 64.5Q171.0 68.1 171.5 74.1L169.0 76.5Q171.5 80.7 171.5 86.7L168.4 88.4Q169.7 93.1 168.9 99.0L166.2 100.2Q167.6 106.6 165.8 113.7L162.0 114.0Q161 106 160 98Q156 92 151 94C150 84 146 76 140 72C130 66 112 64 102 70C94 74 90 84 89 94Q83 92 79 98Q77 106 76 114Z"/>
+
+      <!-- small gold hoops -->
+      <circle cx="86" cy="125" r="3.8" fill="none" stroke="#0a080c" stroke-width="4.4"/>
+      <circle cx="86" cy="125" r="3.8" fill="none" stroke="#e2b24c" stroke-width="2"/>
+      <circle cx="154" cy="125" r="3.8" fill="none" stroke="#0a080c" stroke-width="4.4"/>
+      <circle cx="154" cy="125" r="3.8" fill="none" stroke="#c9993a" stroke-width="2"/>
+
+      <!-- hooded, half-lidded eyes that have already seen enough -->
+      <path fill="#e6c0aa" d="M92 101Q105 94 118 100V105Q105 99 94 105Z"/>
+      <path fill="#dcb39b" d="M148 101Q135 94 122 100V105Q135 99 146 105Z"/>
+      <path fill="#fff" d="M95 104.5Q105 99.8 115 103.5Q105 109 95 104.5Z"/>
+      <path fill="#fff" d="M145 104.5Q135 99.8 125 103.5Q135 109 145 104.5Z"/>
+      <g clip-path="url(#mp-eyes)">
+        <circle cx="105.5" cy="105.4" r="4.6" fill="#6b8696"/><circle cx="134.5" cy="105.4" r="4.6" fill="#6b8696"/>
+        <circle cx="105.5" cy="105.4" r="2.4" fill="#0a080c"/><circle cx="134.5" cy="105.4" r="2.4" fill="#0a080c"/>
+        <circle cx="106.9" cy="104.2" r="1" fill="#fff"/><circle cx="135.9" cy="104.2" r="1" fill="#fff"/>
+      </g>
+      <path fill="none" stroke="#0a080c" stroke-width="3" d="M93 105.2Q105 99.4 116 103.4M147 105.2Q135 99.4 124 103.4"/>
+      <path fill="none" stroke="#7a5446" stroke-width="1.4" d="M95 104.5Q105 109 115 103.5M145 104.5Q135 109 125 103.5"/>
+      <path fill="none" stroke="#c99d86" stroke-width="1.8" d="M95 99.5Q105 95.5 115 98.5M145 99.5Q135 95.5 125 98.5"/>
+      <path fill="none" stroke="#6e5f58" stroke-width="3" d="M92 91Q102 82.5 116 88.5M124 88.5Q138 82.5 148 91"/>
+
+      <!-- long straight nose with a soft tip, lips pressed thin, corners turned down -->
+      <path fill="none" stroke="#d6a890" stroke-width="2.2" d="M121.5 104L123.5 123Q125 128 120.5 129.5Q116.5 130 114 127.5"/>
+      <path fill="none" stroke="#e4c1ac" stroke-width="1.6" d="M109 130Q106 135 107 140M131 130Q134 135 133 140"/>
+      <path fill="#c9605a" d="M111 141Q115 138.4 118 138.8Q120 139.6 122 138.8Q125 138.4 129 141Q120 141.8 111 141Z"/>
+      <path fill="#da786b" d="M112.4 141.6Q120 142.6 127.6 141.6Q125 144.8 120 145Q115 144.8 112.4 141.6Z"/>
+      <path fill="none" stroke="#8a3632" stroke-width="1.8" d="M110.4 141.4Q120 142.2 129 141.2L130.6 140.2"/>
+      <path fill="none" stroke="#dcb39b" stroke-width="1.8" d="M116 149.5Q120 150.8 124 149.5"/>
+    </g>
+
+    <!-- the glass desk and her coffee -->
+    <rect x="8" y="216" width="224" height="26" fill="#bcd6df" fill-opacity=".28" stroke="#0a080c" stroke-width="3.5"/>
+    <path fill="none" stroke="#eaf6fa" stroke-opacity=".8" stroke-width="2.4" d="M12 220H228"/>
+    <g transform="translate(196 220) scale(.8) translate(-191 -220)">
+      <path fill="#f6f4ef" stroke="#0a080c" stroke-width="3" d="M176 182L180 220H202L206 182Z"/>
+      <path fill="#b9895b" stroke="#0a080c" stroke-width="2" d="M177.6 196L178.8 208H203.2L204.4 196Z"/>
+      <path fill="#f6f4ef" stroke="#0a080c" stroke-width="3" d="M173 182V176Q191 170 209 176V182Z"/>
+      <path fill="none" stroke="#ffffff" stroke-width="2.4" d="M182 186L184 194M185 211L185.4 216"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #ad8ee6)"/>
+</svg>

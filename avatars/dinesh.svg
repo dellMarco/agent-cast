@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="dn-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="dn-eyes"><path d="M96 105Q105 100 114 104Q105 109.5 96 105ZM144 105Q135 100 126 104Q135 109.5 144 105Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#dn-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- the hacker hostel: his monitor full of Java on the left, the Pied Piper logo on the wall. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #7aa2f7) 16%, #0d1017)"/>
+
+    <g>
+      <rect x="12" y="32" width="72" height="88" rx="5" fill="#232733" stroke="#07090d" stroke-width="3"/>
+      <rect x="18" y="38" width="60" height="74" rx="2" fill="#151925"/>
+      <g fill="none" stroke-width="3.4">
+        <path stroke="#c792ea" d="M22 46h12"/><path stroke="#82aaff" d="M37 46h22"/>
+        <path stroke="#c792ea" d="M28 55h10"/><path stroke="#ffcb6b" d="M41 55h14"/><path stroke="#89ddff" d="M58 55h6"/>
+        <path stroke="#82aaff" d="M34 64h18"/><path stroke="#c3e88d" d="M55 64h18"/>
+        <path stroke="#c792ea" d="M34 73h8"/><path stroke="#f78c6c" d="M45 73h10"/><path stroke="#89ddff" d="M58 73h8"/>
+        <path stroke="#82aaff" d="M40 82h20"/><path stroke="#c3e88d" d="M63 82h10"/>
+        <path stroke="#676e95" d="M34 91h26"/>
+        <path stroke="#89ddff" d="M28 100h6"/>
+        <path stroke="#89ddff" d="M22 108h6"/>
+      </g>
+      <path fill="#2c3140" stroke="#07090d" stroke-width="2.5" d="M42 120H54L56 132H40Z"/>
+      <rect x="30" y="131" width="36" height="6" rx="2" fill="#2c3140" stroke="#07090d" stroke-width="2.5"/>
+    </g>
+
+    <g>
+      <rect x="160" y="34" width="62" height="78" rx="3" fill="#eef1ec" stroke="#07090d" stroke-width="3"/>
+      <rect x="172" y="42" width="38" height="38" rx="10" fill="#3fae5a" stroke="#07090d" stroke-width="2.5"/>
+      <path fill="#fff" d="M184 72V50H194Q202 50 202 58Q202 66 194 66H189.5V72Z"/>
+      <path fill="#3fae5a" d="M189.5 55H193.5Q196.5 55 196.5 58Q196.5 61 193.5 61H189.5Z"/>
+      <text x="191" y="95" text-anchor="middle" font-family="sans-serif" font-size="8.4" font-weight="800" fill="#2a3a2e" letter-spacing=".4">PIED</text>
+      <text x="191" y="105" text-anchor="middle" font-family="sans-serif" font-size="8.4" font-weight="800" fill="#2a3a2e" letter-spacing=".4">PIPER</text>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(120 240) scale(.93) translate(-120 -240)">
+    <!-- maroon zip hoodie, open over a grey tee -->
+    <path fill="#6b3241" stroke="#090708" stroke-width="4" d="M26 248C28 208 50 190 88 182H152C190 190 212 208 214 248Z"/>
+    <path fill="#7f4152" d="M38 248C40 220 54 202 80 192L70 248Z"/>
+    <path fill="#562734" d="M202 248C200 220 186 202 160 192L170 248Z"/>
+    <!-- the hood, down, bunched behind the neck -->
+    <path fill="#5a2a37" stroke="#090708" stroke-width="3.5" d="M82 188C84 170 98 160 120 160C142 160 156 170 158 188Q140 180 120 180Q100 180 82 188Z"/>
+    <path fill="none" stroke="#7f4152" stroke-width="2.5" d="M90 178Q104 168 120 167"/>
+
+    <!-- neck -->
+    <path fill="#bf8661" stroke="#090708" stroke-width="3.5" d="M106 146V186H134V146Z"/>
+    <path fill="#a06b48" d="M107.8 148Q120 170 132.2 148V166Q120 182 107.8 166Z"/>
+
+    <!-- the tee between the open zip -->
+    <path fill="#8d939e" stroke="#090708" stroke-width="3" d="M105 182L99 248H141L135 182Z"/>
+    <path fill="#757b86" d="M128 186L135 182L141 248H130Z"/>
+    <path fill="none" stroke="#090708" stroke-width="3" d="M106 182Q120 194 134 182"/>
+    <path fill="none" stroke="#0e0b0c" stroke-width="5" d="M105 183L99 248M135 183L141 248"/>
+    <path fill="none" stroke="#b3a8ac" stroke-width="2.6" stroke-linecap="butt" stroke-dasharray="2 2.4" d="M105 184L99 248M135 184L141 248"/>
+
+    <!-- the gold chain, worn with conviction -->
+    <path fill="none" stroke="#2a1d06" stroke-width="7.5" d="M108 186Q110 214 120 217Q130 214 132 186"/>
+    <path fill="none" stroke="#e2ae35" stroke-width="5" stroke-dasharray="4.6 1.8" stroke-linecap="butt" d="M108 186Q110 214 120 217Q130 214 132 186"/>
+    <path fill="none" stroke="#fbe7a4" stroke-width="1.6" stroke-dasharray="2 4.4" stroke-linecap="butt" d="M107.6 188Q110 212 120 215"/>
+
+    <!-- ears -->
+    <path fill="#c88f69" stroke="#090708" stroke-width="3.5" d="M88 96Q76 94 77 107Q79 120 89 120Z"/>
+    <path fill="#b57c58" stroke="#090708" stroke-width="3.5" d="M152 96Q164 94 163 107Q161 120 151 120Z"/>
+    <path fill="none" stroke="#a06b48" stroke-width="2" d="M85 101Q81 105 83 112M155 101Q159 105 157 112"/>
+
+    <!-- face: long, a strong jaw -->
+    <path fill="#cf9670" stroke="#090708" stroke-width="4" d="M87 102C87 74 101 58 120 58C139 58 153 74 153 102C153 128 150 146 143 156Q132 168 120 168Q108 168 97 156C90 146 87 128 87 102Z"/>
+    <path fill="#b98058" d="M153 102C153 128 150 146 143 156Q132 168 120 168C135 157 144 130 144 100C144 86 139 76 132 68C146 72 153 86 153 102Z"/>
+
+    <!-- short beard along the jaw, into the moustache -->
+    <path fill="#664639" d="M87.5 102C86.5 130 92 150 104 161Q112 168 120 168Q128 168 136 161C148 150 153.5 130 152.5 102L149 103C149 116 146 125 141 131Q136 135 132 137Q126 135.5 120 136Q114 135.5 108 137Q104 135 99 131C94 125 91 116 91 103Z"/>
+    <path fill="#4a3229" d="M107 138Q114 135 120 135.8Q126 135 133 138L131 142Q126 140 120 140.4Q114 140 109 142Z"/>
+    <path fill="none" stroke="#090708" stroke-width="4" d="M87 102C87 74 101 58 120 58C139 58 153 74 153 102C153 128 150 146 143 156Q132 168 120 168Q108 168 97 156C90 146 87 128 87 102Z"/>
+    <path fill="none" stroke="#4a3229" stroke-width="1.6" d="M96 138l1.5 3M102 148l1.5 3M138 148l-1.5 3M144 138l-1.5 3M93 120l1 3M147 120l-1 3"/>
+
+    <!-- thick black hair, swept up and over to one side -->
+    <path fill="#141012" stroke="#090708" stroke-width="3" d="M88 100C86 90 85 80 87 72Q85 64 90 58Q91 51 98 48Q103 45 110 45Q116 41 124 42Q131 40 137 43Q145 43 149 48Q156 50 156 57Q160 63 157 72C157 84 155 93 152 100C151 93 150 86 148 81Q146 77 141 76Q136 70 128 70Q123 66 117 68Q111 66 105 70Q99 72 97 77Q94 79 93 82C91 88 90 94 88 100Z"/>
+    <path fill="none" stroke="#3a3236" stroke-width="2.2" d="M104 69Q110 58 122 52M121 66Q130 56 143 52M140 71Q147 64 152 58"/>
+
+    <!-- deep-set eyes under low, knitted brows -->
+    <path fill="#b98058" d="M92 101Q104 94 116 100V105Q105 99 94 105Z"/>
+    <path fill="#a9744f" d="M148 101Q136 94 124 100V105Q135 99 146 105Z"/>
+    <path fill="#fff" d="M96 105Q105 100 114 104Q105 109.5 96 105Z"/><path fill="#fff" d="M144 105Q135 100 126 104Q135 109.5 144 105Z"/>
+    <g clip-path="url(#dn-eyes)">
+      <circle cx="105.5" cy="104.2" r="4.7" fill="#2e1c13"/><circle cx="134.5" cy="104.2" r="4.7" fill="#2e1c13"/>
+      <circle cx="105.5" cy="104.2" r="2.5" fill="#090708"/><circle cx="134.5" cy="104.2" r="2.5" fill="#090708"/>
+      <circle cx="107" cy="103" r="1.1" fill="#fff"/><circle cx="136" cy="103" r="1.1" fill="#fff"/>
+    </g>
+    <path fill="none" stroke="#090708" stroke-width="3" d="M96 105Q105 100 114 104M144 105Q135 100 126 104"/>
+    <path fill="none" stroke="#090708" stroke-width="1.6" d="M96 105Q105 109.5 114 104M144 105Q135 109.5 126 104"/>
+    <path fill="none" stroke="#a9744f" stroke-width="1.8" d="M98 112Q105 115 112 112M142 112Q135 115 128 112"/>
+    <path fill="none" stroke="#141012" stroke-width="6" d="M91 93.5Q103 88.5 116 93.5M149 93.5Q137 88.5 124 93.5"/>
+    <path fill="none" stroke="#9c6747" stroke-width="1.8" d="M120 94V99"/>
+
+    <!-- long nose; the mouth half open, about to object -->
+    <path fill="none" stroke="#93603f" stroke-width="2.8" d="M122 101L125 123Q127 129 121 130Q116 131 113 127"/>
+    <path fill="none" stroke="#93603f" stroke-width="2.2" d="M112.5 123Q109.5 127 112.5 130.5M128.5 124Q131 127 128.5 130"/>
+    <path fill="#3a1716" stroke="#090708" stroke-width="2.4" d="M112.5 147Q120 143.5 127.5 147.6Q120 152 112.5 147Z"/>
+    <path fill="#a8685a" d="M114 151Q120 155.5 126 151.4Q120 153 114 151Z"/>
+    </g>
+
+    <!-- the desk edge and his keyboard -->
+    <rect x="8" y="224" width="224" height="18" fill="#3b3f4c" stroke="#07090d" stroke-width="3.5"/>
+    <path fill="none" stroke="#535868" stroke-width="2.5" d="M14 229H226"/>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #7aa2f7)"/>
+</svg>

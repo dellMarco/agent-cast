@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <clipPath id="mg-tile"><rect x="8" y="8" width="224" height="224" rx="52"/></clipPath>
+    <clipPath id="mg-body"><path d="M24 275V248C28 210 46 192 86 182L100 176H140L154 182C194 192 212 210 216 248V275Z"/></clipPath>
+    <clipPath id="mg-hair"><path d="M86.0 104.0C79.5 109.4 69.2 98.5 75.7 93.1C70.3 95.4 62.3 82.9 67.7 80.6C58.0 81.9 54.0 67.7 63.6 66.4C57.2 65.6 57.5 50.7 64.0 51.5C56.7 48.6 61.1 34.4 68.4 37.3C60.0 31.1 69.5 20.3 77.9 26.5C74.0 22.1 87.8 22.9 91.7 27.2C87.1 20.1 99.2 28.8 103.8 35.9C101.8 30.4 114.6 37.7 116.6 43.2C118.1 33.5 132.0 30.4 130.6 40.0C133.7 34.3 145.6 25.1 142.5 30.8C147.2 24.6 160.7 18.5 155.9 24.7C163.6 17.7 176.2 24.1 168.5 31.0C173.7 28.2 179.7 41.9 174.6 44.7C182.8 42.6 185.0 57.4 176.8 59.4C182.6 59.5 180.9 74.3 175.1 74.2C184.4 76.9 178.0 90.4 168.7 87.7C174.2 91.1 164.4 102.5 158.9 99.1C164.5 104.5 159.6 109.4 154.0 104.0L154.0 104.0Q153.9 102.6 151.0 95.0Q149.8 94.2 145.8 87.3Q143.4 87.6 138.5 81.6Q134.9 83.5 129.5 78.8Q125.1 81.8 120.0 78.0Q114.9 81.8 110.5 78.8Q105.1 83.5 101.5 81.6Q96.6 87.6 94.2 87.2Q90.2 94.2 89.0 95.0Q86.1 102.6 86.0 104.0Z"/></clipPath>
+    <clipPath id="mg-eyes"><path d="M95 104Q104 96.6 114 102.6Q104 109 95 104ZM145 102.4Q136 94.8 126 101.2Q136 107.6 145 102.4Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#mg-tile)" stroke-linejoin="round" stroke-linecap="round">
+    <!-- the Derelicte show: runway spotlights on the left, the campaign poster on the right. The tile takes the theme's tone, the character doesn't. -->
+    <rect x="8" y="8" width="224" height="224" style="fill:color-mix(in srgb, var(--c, #ad8ee6) 16%, #15111a)"/>
+
+    <g>
+      <path fill="#fff4cf" fill-opacity=".1" d="M28 40L4 232H70L46 40Z"/>
+      <path fill="#fff4cf" fill-opacity=".1" d="M66 40L50 232H112L84 40Z"/>
+      <rect x="8" y="22" width="104" height="8" fill="#3a3540" stroke="#0a080c" stroke-width="3"/>
+      <path fill="none" stroke="#56505e" stroke-width="2" d="M14 26H106"/>
+      <path fill="#2b2731" stroke="#0a080c" stroke-width="3" d="M28 30H46L49 44H25Z"/>
+      <path fill="#2b2731" stroke="#0a080c" stroke-width="3" d="M66 30H84L87 44H63Z"/>
+      <path fill="#fff4cf" stroke="#0a080c" stroke-width="2.5" d="M26 44H48Q46 49 37 49Q28 49 26 44Z"/>
+      <path fill="#fff4cf" stroke="#0a080c" stroke-width="2.5" d="M64 44H86Q84 49 75 49Q66 49 64 44Z"/>
+    </g>
+
+    <g>
+      <rect x="158" y="30" width="68" height="120" fill="#2c2722" stroke="#0a080c" stroke-width="3"/>
+      <path fill="#cfc6ae" stroke="#0a080c" stroke-width="1.6" d="M162 92L178 86L190 94L186 112L168 116L160 104Z"/>
+      <path fill="#e4dcc6" stroke="#0a080c" stroke-width="1.6" d="M196 98L214 92L224 106L218 126L200 124L194 110Z"/>
+      <path fill="none" stroke="#8e8670" stroke-width="1.6" d="M166 96L182 92M164 102L184 99M166 108L180 106M199 102L215 98M199 108L218 106M201 114L216 113"/>
+      <path fill="#121014" stroke="#0a080c" stroke-width="2" d="M170 150Q164 128 178 122Q186 114 194 122Q210 124 206 150Z"/>
+      <path fill="none" stroke="#5a5560" stroke-width="2" d="M180 128Q186 124 190 128"/>
+      <rect x="162" y="40" width="60" height="18" fill="#e9e3d4"/>
+      <text x="192" y="54" text-anchor="middle" textLength="54" lengthAdjust="spacingAndGlyphs" font-family="Impact, 'Arial Narrow', 'Liberation Sans Narrow', sans-serif" font-size="14" font-weight="700" fill="#15111a">DERELICTE</text>
+      <path fill="none" stroke="#8e8670" stroke-width="1.6" d="M164 66H200M164 72H190"/>
+    </g>
+
+    <!-- the character, set back from the viewer -->
+    <g transform="translate(0 -4) translate(120 240) scale(.93) translate(-120 -240)">
+
+      <!-- the outfit from the film: a grey ribbed sweater with his name across the chest, a bunched black cowl at the throat -->
+      <path fill="#8e929b" stroke="#0a080c" stroke-width="4" d="M24 275V248C28 210 46 192 86 182L100 176H140L154 182C194 192 212 210 216 248V275Z"/>
+      <g clip-path="url(#mg-body)">
+        <path fill="#a4a8b1" d="M36 275V248C40 220 54 202 78 192L64 275Z"/>
+        <path fill="#767a83" d="M204 275V248C200 220 186 202 162 192L176 275Z"/>
+        <path fill="none" stroke="#7d818a" stroke-width="1.6" d="M48 200V275M58 194V275M68 190V275M78 186V275M88 184V275M98 182V275M108 182V275M118 182V275M128 182V275M138 182V275M148 184V275M158 186V275M168 190V275M178 194V275M188 200V275M198 208V275"/>
+        <path id="mg-name" fill="none" d="M30 194Q120 258 210 194"/>
+        <text font-family="'Arial Black', 'DejaVu Sans', Arial, sans-serif" font-size="28" font-weight="900" fill="#17161b" letter-spacing="1"><textPath href="#mg-name" startOffset="50%" text-anchor="middle">MUGATU</textPath></text>
+      </g>
+
+      <!-- neck, its base lost in the cowl -->
+      <path fill="#efcbb4" stroke="#0a080c" stroke-width="3.5" d="M104 148V178H136V148Z"/>
+      <path fill="#d9ad96" d="M105.8 150Q120 170 134.2 150V164Q120 180 105.8 164Z"/>
+
+      <path fill="#1c1b21" stroke="#0a080c" stroke-width="3.5" d="M70 192C66 168 80 152 98 150Q110 164 120 166Q130 164 142 150C160 152 174 168 170 192C164 208 142 214 120 214C98 214 76 208 70 192Z"/>
+      <path fill="none" stroke="#3d3c45" stroke-width="2.4" d="M84 172Q98 190 117 196M156 170Q144 188 127 198M92 205Q120 211 148 205M100 156Q104 162 110 164"/>
+      <path fill="none" stroke="#5a5963" stroke-width="2.6" d="M77 184Q80 166 95 157"/>
+
+      <!-- ears, left uncovered by the short sides -->
+      <path fill="#f5d4c0" stroke="#0a080c" stroke-width="3.5" d="M84 98Q73 96 74 108Q76 121 86 121Z"/>
+      <path fill="#e8c1aa" stroke="#0a080c" stroke-width="3.5" d="M156 98Q167 96 166 108Q164 121 154 121Z"/>
+      <path fill="none" stroke="#d9ad96" stroke-width="2" d="M81 103Q78 108 81 115M159 103Q162 108 159 115"/>
+
+      <!-- face: Ferrell's long face and broad, square chin, powdered pale -->
+      <path fill="#f7dac7" stroke="#0a080c" stroke-width="4" d="M83 104C83 74 99 60 120 60C141 60 157 74 157 104C157 130 155 148 148 158Q136 172 120 172Q104 172 92 158C85 148 83 130 83 104Z"/>
+      <path fill="#e9c4ae" d="M157 104C157 130 155 148 148 158Q136 172 120 172C137 161 148 132 148 100C148 86 143 76 136 68C150 72 157 86 157 104Z"/>
+      <path fill="#efcfba" d="M92 126Q95 142 105 152Q96 148 90 136Z"/>
+      <ellipse cx="99" cy="126" rx="8" ry="5" fill="#e8806a" fill-opacity=".16"/>
+      <ellipse cx="142" cy="125" rx="7" ry="4.6" fill="#e8806a" fill-opacity=".14"/>
+
+      <!-- platinum curls: two tufts and the dip between, one curl dropped on the forehead -->
+      <path fill="#eef0f4" d="M86.0 104.0C79.5 109.4 69.2 98.5 75.7 93.1C70.3 95.4 62.3 82.9 67.7 80.6C58.0 81.9 54.0 67.7 63.6 66.4C57.2 65.6 57.5 50.7 64.0 51.5C56.7 48.6 61.1 34.4 68.4 37.3C60.0 31.1 69.5 20.3 77.9 26.5C74.0 22.1 87.8 22.9 91.7 27.2C87.1 20.1 99.2 28.8 103.8 35.9C101.8 30.4 114.6 37.7 116.6 43.2C118.1 33.5 132.0 30.4 130.6 40.0C133.7 34.3 145.6 25.1 142.5 30.8C147.2 24.6 160.7 18.5 155.9 24.7C163.6 17.7 176.2 24.1 168.5 31.0C173.7 28.2 179.7 41.9 174.6 44.7C182.8 42.6 185.0 57.4 176.8 59.4C182.6 59.5 180.9 74.3 175.1 74.2C184.4 76.9 178.0 90.4 168.7 87.7C174.2 91.1 164.4 102.5 158.9 99.1C164.5 104.5 159.6 109.4 154.0 104.0L154.0 104.0Q153.9 102.6 151.0 95.0Q149.8 94.2 145.8 87.3Q143.4 87.6 138.5 81.6Q134.9 83.5 129.5 78.8Q125.1 81.8 120.0 78.0Q114.9 81.8 110.5 78.8Q105.1 83.5 101.5 81.6Q96.6 87.6 94.2 87.2Q90.2 94.2 89.0 95.0Q86.1 102.6 86.0 104.0Z"/>
+      <g clip-path="url(#mg-hair)">
+        <path fill="#c4c9d4" d="M156 22Q184 32 178 70Q170 90 154 106L150 86Q170 62 156 22Z"/>
+        <path fill="#c4c9d4" d="M102 34Q114 44 120 50Q126 44 138 34Q128 50 120 64Q112 50 102 34Z"/>
+        <path fill="none" stroke="#b5bac7" stroke-width="2" d="M80.2 33.3A4.4 4.4 0 1 1 87.0 37.9M100.4 37.1A4.4 4.4 0 1 1 93.8 32.3M150.5 35.8A4.4 4.4 0 1 1 155.7 42.0M81.0 50.8A4.4 4.4 0 1 1 77.4 43.1M91.9 53.5A4.4 4.4 0 1 1 92.3 45.7M101.2 46.4A4.4 4.4 0 1 1 108.7 50.6M115.2 43.1A4.4 4.4 0 1 1 115.5 51.2M127.9 49.8A4.4 4.4 0 1 1 136.2 50.1M148.2 53.4A4.4 4.4 0 1 1 151.5 46.3M160.4 45.4A4.4 4.4 0 1 1 158.7 53.5M67.9 61.0A4.4 4.4 0 1 1 75.3 61.5M86.7 61.4A4.4 4.4 0 1 1 81.3 56.1M102.0 57.6A4.4 4.4 0 1 1 94.5 61.2M108.8 58.7A4.4 4.4 0 1 1 113.7 65.0M122.9 62.9A4.4 4.4 0 1 1 130.0 65.6M135.4 57.7A4.4 4.4 0 1 1 135.1 64.4M151.8 62.4A4.4 4.4 0 1 1 159.3 61.0M168.1 64.1A4.4 4.4 0 1 1 165.7 55.9M78.1 76.8A4.4 4.4 0 1 1 74.4 69.3M94.3 76.2A4.4 4.4 0 1 1 89.3 69.8M106.9 70.1A4.4 4.4 0 1 1 100.7 73.6M115.2 75.7A4.4 4.4 0 1 1 122.0 73.9M136.6 75.1A4.4 4.4 0 1 1 135.2 66.8M142.0 70.2A4.4 4.4 0 1 1 147.4 76.6M155.9 75.5A4.4 4.4 0 1 1 163.2 72.8M81.9 81.3A4.4 4.4 0 1 1 84.2 89.6M153.2 87.3A4.4 4.4 0 1 1 153.2 78.8M93.6 97.1A4.4 4.4 0 1 1 88.6 92.0"/>
+        <path fill="none" stroke="#ffffff" stroke-width="3" d="M68 50Q68 34 80 28M140 36Q148 27 158 27"/>
+      </g>
+      <path fill="none" stroke="#0a080c" stroke-width="3.5" d="M86.0 104.0C79.5 109.4 69.2 98.5 75.7 93.1C70.3 95.4 62.3 82.9 67.7 80.6C58.0 81.9 54.0 67.7 63.6 66.4C57.2 65.6 57.5 50.7 64.0 51.5C56.7 48.6 61.1 34.4 68.4 37.3C60.0 31.1 69.5 20.3 77.9 26.5C74.0 22.1 87.8 22.9 91.7 27.2C87.1 20.1 99.2 28.8 103.8 35.9C101.8 30.4 114.6 37.7 116.6 43.2C118.1 33.5 132.0 30.4 130.6 40.0C133.7 34.3 145.6 25.1 142.5 30.8C147.2 24.6 160.7 18.5 155.9 24.7C163.6 17.7 176.2 24.1 168.5 31.0C173.7 28.2 179.7 41.9 174.6 44.7C182.8 42.6 185.0 57.4 176.8 59.4C182.6 59.5 180.9 74.3 175.1 74.2C184.4 76.9 178.0 90.4 168.7 87.7C174.2 91.1 164.4 102.5 158.9 99.1C164.5 104.5 159.6 109.4 154.0 104.0L154.0 104.0Q153.9 102.6 151.0 95.0Q149.8 94.2 145.8 87.3Q143.4 87.6 138.5 81.6Q134.9 83.5 129.5 78.8Q125.1 81.8 120.0 78.0Q114.9 81.8 110.5 78.8Q105.1 83.5 101.5 81.6Q96.6 87.6 94.2 87.2Q90.2 94.2 89.0 95.0Q86.1 102.6 86.0 104.0Z"/>
+      <path fill="#eef0f4" stroke="#0a080c" stroke-width="2.6" d="M114 79Q111 92 121 93Q129 93 129 86Q129 79 122 79.6Q117 80.4 117.6 85.4Q118.4 89 122.4 88"/>
+
+      <!-- brows thin and hoisted, lids at half-mast, the eyes sliding off to one side -->
+      
+      
+      <path fill="#fff" d="M95 104Q104 96.6 114 102.6Q104 109 95 104Z"/>
+      <path fill="#fff" d="M145 102.4Q136 94.8 126 101.2Q136 107.6 145 102.4Z"/>
+      <g clip-path="url(#mg-eyes)">
+        <circle cx="108.8" cy="103" r="4.8" fill="#6d8a94"/><circle cx="139.8" cy="101.4" r="4.8" fill="#6d8a94"/>
+        <circle cx="108.8" cy="103" r="2.5" fill="#0a080c"/><circle cx="139.8" cy="101.4" r="2.5" fill="#0a080c"/>
+        <circle cx="110.3" cy="101.8" r="1.1" fill="#fff"/><circle cx="141.3" cy="100.2" r="1.1" fill="#fff"/>
+      </g>
+      <path fill="none" stroke="#0a080c" stroke-width="3" d="M93 103.6Q104 96 115 102.4M147 102Q136 94 125 101"/>
+      <path fill="none" stroke="#0a080c" stroke-width="1.5" d="M95 104Q104 109 114 102.6M145 102.4Q136 107.6 126 101.2"/>
+      <path fill="none" stroke="#d9ad96" stroke-width="1.8" d="M96 97Q104 92.8 112 95.8M144 95.4Q136 90.8 128 93.8"/>
+      <path fill="none" stroke="#5b4a44" stroke-width="2.8" d="M92 92Q102 84.6 115 89"/>
+      <path fill="none" stroke="#5b4a44" stroke-width="2.8" d="M125 88Q137 78.6 149 86"/>
+
+      <!-- long nose with a round tip -->
+      <path fill="none" stroke="#cf9f86" stroke-width="2.8" d="M122 102L125 122Q129 128 123 130.5Q118 132 114 128.6"/>
+      <path fill="none" stroke="#e2b9a2" stroke-width="1.8" d="M134 128Q139 133 138 140M107 128Q102 133 103 140"/>
+
+      <!-- the pout: lips pushed forward under a faint white moustache -->
+      <path fill="#eef0f4" stroke="#0a080c" stroke-width="1.6" d="M108 139Q114 135.8 120 137.4Q126 135.8 132 139Q126 138.6 120 139.6Q114 138.6 108 139Z"/>
+      <path fill="#cf8a80" d="M111.5 143Q116 140.6 120 141.4Q124 140.6 128.5 143Q120 144.4 111.5 143Z"/>
+      <path fill="#dc9b90" d="M112.5 143.6Q120 145 127.5 143.6Q125.5 149.4 120 149.6Q114.5 149.4 112.5 143.6Z"/>
+      <path fill="none" stroke="#7c3f3a" stroke-width="1.8" d="M109.6 144.6L111 143.2Q120 144.6 129 143.2L130.4 144.6"/>
+      <path fill="none" stroke="#f3c0b6" stroke-width="1.4" d="M117 147.6Q120 148.4 123 147.6"/>
+
+      <!-- white goatee, combed to a point below the chin -->
+      <path fill="#eef0f4" stroke="#0a080c" stroke-width="3" d="M110 150.5Q120 154.5 130 150.5Q134.5 157 133 165Q131 172 126 175L123.5 180L120.5 175.5L117 179.5L114.6 174Q109.5 170 108 163Q107 156 110 150.5Z"/>
+      <path fill="none" stroke="#b5bac7" stroke-width="1.8" d="M114 157Q113.5 164 116 171M120.5 157.5Q120.5 165 121 172M127 157Q128 164 126 170"/>
+    </g>
+  </g>
+
+  <rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke-width="5" style="stroke:var(--c, #ad8ee6)"/>
+</svg>
