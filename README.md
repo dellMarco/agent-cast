@@ -6,13 +6,13 @@ Seven subagent roles for Claude Code, each played by a small cast of characters,
 
 | Role | Does | Model | Cast |
 |---|---|---|---|
-| [architect](agents/architect.md) | System design, networking, diagnosis. Writes designs, never code | opus | Gilfoyle<br><img src="avatars/gilfoyle.svg" width="56" alt="Gilfoyle" title="Gilfoyle"> |
-| [builder](agents/builder.md) | Builds one clear task and reports | sonnet | Elliot, Neo, Dinesh, Bob, Ada<br><img src="avatars/elliot.svg" width="56" alt="Elliot" title="Elliot"> <img src="avatars/neo.svg" width="56" alt="Neo" title="Neo"> <img src="avatars/dinesh.svg" width="56" alt="Dinesh" title="Dinesh"> <img src="avatars/bob.svg" width="56" alt="Bob" title="Bob"> <img src="avatars/ada.svg" width="56" alt="Ada" title="Ada"> |
-| [designer](agents/designer.md) | Mockups, design reviews, layout, theming | opus | Don, Mugatu, Miranda<br><img src="avatars/don.svg" width="56" alt="Don" title="Don"> <img src="avatars/mugatu.svg" width="56" alt="Mugatu" title="Mugatu"> <img src="avatars/miranda.svg" width="56" alt="Miranda" title="Miranda"> |
-| [lawyer](agents/lawyer.md) | German and EU law for your own projects, from the official texts | opus | Harvey, Saul, Murdock<br><img src="avatars/harvey.svg" width="56" alt="Harvey" title="Harvey"> <img src="avatars/saul.svg" width="56" alt="Saul" title="Saul"> <img src="avatars/murdock.svg" width="56" alt="Murdock" title="Murdock"> |
-| [researcher](agents/researcher.md) | Research outside the codebase, with rated sources | sonnet | Scully, Holmes, Indy, Lara<br><img src="avatars/scully.svg" width="56" alt="Scully" title="Scully"> <img src="avatars/holmes.svg" width="56" alt="Holmes" title="Holmes"> <img src="avatars/indy.svg" width="56" alt="Indy" title="Indy"> <img src="avatars/lara.svg" width="56" alt="Lara" title="Lara"> |
-| [reviewer](agents/reviewer.md) | Reviews a diff against its goal, always with fresh context | opus | Spock, Dredd, McGonagall<br><img src="avatars/spock.svg" width="56" alt="Spock" title="Spock"> <img src="avatars/dredd.svg" width="56" alt="Dredd" title="Dredd"> <img src="avatars/mcgonagall.svg" width="56" alt="McGonagall" title="McGonagall"> |
-| [tester](agents/tester.md) | Uses a UI change the way a user would, with screenshots | sonnet | GLaDOS, Monk, Mr. Bean<br><img src="avatars/glados.svg" width="56" alt="GLaDOS" title="GLaDOS"> <img src="avatars/monk.svg" width="56" alt="Monk" title="Monk"> <img src="avatars/mr-bean.svg" width="56" alt="Mr. Bean" title="Mr. Bean"> |
+| [architect](agents/architect.md) | System design, networking, diagnosis. Writes designs, never code | opus | Gilfoyle<br><img src="avatars/gilfoyle.webp" width="56" alt="Gilfoyle" title="Gilfoyle"> |
+| [builder](agents/builder.md) | Builds one clear task and reports | sonnet | Elliot, Neo, Dinesh, Bob, Ada<br><img src="avatars/elliot.webp" width="56" alt="Elliot" title="Elliot"> <img src="avatars/neo.webp" width="56" alt="Neo" title="Neo"> <img src="avatars/dinesh.webp" width="56" alt="Dinesh" title="Dinesh"> <img src="avatars/bob.webp" width="56" alt="Bob" title="Bob"> <img src="avatars/ada.webp" width="56" alt="Ada" title="Ada"> |
+| [designer](agents/designer.md) | Mockups, design reviews, layout, theming | opus | Don, Mugatu, Miranda<br><img src="avatars/don.webp" width="56" alt="Don" title="Don"> <img src="avatars/mugatu.webp" width="56" alt="Mugatu" title="Mugatu"> <img src="avatars/miranda.webp" width="56" alt="Miranda" title="Miranda"> |
+| [lawyer](agents/lawyer.md) | German and EU law for your own projects, from the official texts | opus | Harvey, Saul, Murdock<br><img src="avatars/harvey.webp" width="56" alt="Harvey" title="Harvey"> <img src="avatars/saul.webp" width="56" alt="Saul" title="Saul"> <img src="avatars/murdock.webp" width="56" alt="Murdock" title="Murdock"> |
+| [researcher](agents/researcher.md) | Research outside the codebase, with rated sources | sonnet | Scully, Holmes, Indy, Lara<br><img src="avatars/scully.webp" width="56" alt="Scully" title="Scully"> <img src="avatars/holmes.webp" width="56" alt="Holmes" title="Holmes"> <img src="avatars/indy.webp" width="56" alt="Indy" title="Indy"> <img src="avatars/lara.webp" width="56" alt="Lara" title="Lara"> |
+| [reviewer](agents/reviewer.md) | Reviews a diff against its goal, always with fresh context | opus | Spock, Dredd, McGonagall<br><img src="avatars/spock.webp" width="56" alt="Spock" title="Spock"> <img src="avatars/dredd.webp" width="56" alt="Dredd" title="Dredd"> <img src="avatars/mcgonagall.webp" width="56" alt="McGonagall" title="McGonagall"> |
+| [tester](agents/tester.md) | Uses a UI change the way a user would, with screenshots | sonnet | GLaDOS, Monk, Mr. Bean<br><img src="avatars/glados.webp" width="56" alt="GLaDOS" title="GLaDOS"> <img src="avatars/monk.webp" width="56" alt="Monk" title="Monk"> <img src="avatars/mr-bean.webp" width="56" alt="Mr. Bean" title="Mr. Bean"> |
 
 ## Install
 
@@ -46,7 +46,9 @@ Don't edit the role and skill files, or the next pull conflicts. What a role sho
 
 ## The pictures
 
-Every character has a portrait in `avatars/`, one SVG named after it (`mr-bean.svg`). Claude Code has no place to show them, so where they appear is up to you: a status line, a dashboard, notifications. Your agent will ask when it follows SETUP.md. The tile's tint follows the CSS variable `--c` when the SVG is inlined, and falls back to a built-in colour otherwise.
+Every character has a painted portrait in `avatars/`, one 512 px WebP named after it (`mr-bean.webp`), standing in its own place. Claude Code has no place to show them, so where they appear is up to you: a status line, a dashboard, notifications. Your agent will ask when it follows SETUP.md.
+
+The first set, cartoon drawings, is in `avatars/drawn/`, one SVG per character. Their tile's tint follows the CSS variable `--c` when the SVG is inlined, and falls back to a built-in colour otherwise.
 
 ## Skills
 
