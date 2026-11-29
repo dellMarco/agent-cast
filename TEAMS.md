@@ -4,7 +4,7 @@
 
 ## How the portraits look
 
-Match the 23 that already exist in `avatars/` (look at `gilfoyle.webp`, `neo.webp`, `mcgonagall.webp` first):
+Match the 22 that already exist in `avatars/` (look at `gilfoyle.webp`, `neo.webp`, `mcgonagall.webp` first):
 
 - Square, 512 × 512, WebP, file name the character's short name in lowercase with dashes (`agent-smith.webp`, `big-head.webp`).
 - Painted, slightly posterised, head and shoulders, looking at the viewer.
