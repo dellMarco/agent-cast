@@ -41,7 +41,7 @@ The roles are written to work anywhere, so each one leaves open what only this u
 - Find the official publisher of that jurisdiction's laws (Germany: gesetze-im-internet.de; EU: EUR-Lex) and confirm it offers the texts for download.
 - With the user, pick the laws that matter for their projects. Download them into one local folder, one file per law, and keep a manifest with each text's version date (the "Stand"). Name that folder, and how to fetch a missing text, in the notes.
 - Find a source for court decisions you can open and cite, and name it too.
-- For another jurisdiction, write three things into the notes from its own official sources: the rule against advising third parties (the German one is § 2 RDG), the topics the role covers, and the "Hand it to a human" list with the local professions.
+- For another jurisdiction, write two things into the notes from its own official sources: the topics the role covers and the "Hand it to a human" list with the local professions.
 
 **designer**
 - Find where each of the user's projects keeps its design rules (tokens, a design system, a style guide) and name those places in that project's notes. No design rules anywhere: ask the user what the look should follow.
