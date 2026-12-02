@@ -4,7 +4,7 @@
 
 ## How the portraits look
 
-Match the 22 that already exist in `avatars/` (look at `gilfoyle.webp`, `neo.webp`, `mcgonagall.webp` first):
+Match the 22 that already exist (SAMBICO's and Community's portraits are one style per team and differ on purpose) in `avatars/` (look at `gilfoyle.webp`, `neo.webp`, `mcgonagall.webp` first):
 
 - Square, 512 × 512, WebP, file name the character's short name in lowercase with dashes (`agent-smith.webp`, `big-head.webp`).
 - Painted, slightly posterised, head and shoulders, looking at the viewer.
@@ -50,15 +50,15 @@ The **Has one** column says whether a portrait exists. *new* means it needs pain
 
 | Character | Role | Actor | Has one | Setting idea |
 |---|---|---|---|---|
-| Gus Fring | lead | Giancarlo Esposito | new | Los Pollos Hermanos, spotless |
+| Gus Fring | lead | Giancarlo Esposito | yes (`gus-fring.webp`) | Los Pollos Hermanos, spotless |
 | Werner Ziegler | architect | Rainer Bock | new | The superlab under construction, below the laundry |
-| Walter White | builder | Bryan Cranston | new | The lab, yellow suit |
-| Gale Boetticher | builder | David Costabile | new | The superlab, glassware |
-| Jesse Pinkman | designer | Aaron Paul | new | His sketchbook, a comic page |
-| Hank Schrader | researcher | Dean Norris | new | DEA office, the evidence board |
-| Kim Wexler | reviewer | Rhea Seehorn | new | A desk, a red pen, a highlighted brief |
-| Mike Ehrmantraut | tester | Jonathan Banks | new | Sweeping a room for bugs |
-| Saul Goodman | lawyer | Bob Odenkirk | yes (`saul.webp`) | |
+| Walter White | builder | Bryan Cranston | yes (`walter-white.webp`) | The lab, yellow suit |
+| Gale Boetticher | builder | David Costabile | yes (`gale-boetticher.webp`) | The superlab, glassware |
+| Jesse Pinkman | designer | Aaron Paul | yes (`jesse-pinkman.webp`) | His sketchbook, a comic page |
+| Hank Schrader | researcher | Dean Norris | yes (`hank-schrader.webp`) | DEA office, the evidence board |
+| Kim Wexler | reviewer | Rhea Seehorn | yes (`kim-wexler.webp`) | A desk, a red pen, a highlighted brief |
+| Mike Ehrmantraut | tester | Jonathan Banks | yes (`mike-ehrmantraut.webp`) | Sweeping a room for bugs |
+| Saul Goodman | lawyer | Bob Odenkirk | yes (`saul.webp`; `saul-goodman.webp` is his SAMBICO redraw) | |
 
 ### mahabala · Baki Hanma
 
@@ -78,14 +78,14 @@ The **Has one** column says whether a portrait exists. *new* means it needs pain
 
 | Character | Role | Actor | Has one | Setting idea |
 |---|---|---|---|---|
-| Jeff Winger | lead | Joel McHale | new | The study room table, mid-speech |
-| Abed Nadir | architect | Danny Pudi | new | The Dreamatorium |
-| Troy Barnes | builder | Donald Glover | new | Air-conditioning repair school |
-| Shirley Bennett | builder | Yvette Nicole Brown | new | Shirley's Sandwiches counter |
-| Dean Pelton | designer | Jim Rash | new | In one of his costumes |
-| Annie Edison | researcher | Alison Brie | new | Binders and colour-coded notes |
-| Britta Perry | reviewer | Gillian Jacobs | new | The study room, arms crossed |
-| Pierce Hawthorne | tester | Chevy Chase | new | Hawthorne Wipes poster behind him |
+| Jeff Winger | lead | Joel McHale | yes (`jeff-winger.webp`) | The study room table, mid-speech |
+| Abed Nadir | architect | Danny Pudi | yes (`abed-nadir.webp`) | The Dreamatorium |
+| Troy Barnes | builder | Donald Glover | yes (`troy-barnes.webp`) | Air-conditioning repair school |
+| Shirley Bennett | builder | Yvette Nicole Brown | yes (`shirley-bennett.webp`) | Shirley's Sandwiches counter |
+| Dean Pelton | designer | Jim Rash | yes (`dean-pelton.webp`) | In one of his costumes |
+| Annie Edison | researcher | Alison Brie | yes (`annie-edison.webp`) | Binders and colour-coded notes |
+| Britta Perry | reviewer | Gillian Jacobs | yes (`britta-perry.webp`) | The study room, arms crossed |
+| Pierce Hawthorne | tester | Chevy Chase | yes (`pierce-hawthorne.webp`) | Hawthorne Wipes poster behind him |
 | Alan Connor | lawyer | Rob Corddry | new | The law firm's glass office |
 
 ### Side projects · Kara with the cast no team uses
@@ -105,4 +105,4 @@ Every project without its own team. Kara leads; all portraits exist apart from K
 
 ## Count
 
-44 new portraits: 10 Matrix (Kara included), 7 Silicon Valley, 8 Breaking Bad / Better Call Saul, 9 Baki, 9 Community, 1 Q.
+29 new portraits still to make: 10 Matrix (Kara included), 7 Silicon Valley, 1 Breaking Bad (Werner Ziegler), 9 Baki, 1 Community (Alan Connor), 1 Q. Done 2026-12-02: 15 (7 SAMBICO drawn caricatures, 8 Community stills) plus Saul's SAMBICO redraw.

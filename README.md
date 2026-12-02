@@ -48,6 +48,8 @@ Don't edit the role and skill files, or the next pull conflicts. What a role sho
 
 Every character has a painted portrait in `avatars/`, one 512 px WebP named after it (`mr-bean.webp`), standing in its own place. Claude Code has no place to show them, so where they appear is up to you: a status line, a dashboard, notifications. Your agent will ask when it follows SETUP.md.
 
+Team portraits (`gus-fring.webp`, `jeff-winger.webp` and so on, listed in [TEAMS.md](TEAMS.md)) are one style per team: SAMBICO's are drawn caricatures, Community's stills from the stop-motion episode. They are actor likenesses, so this repo stays private.
+
 The first set, cartoon drawings, is in `avatars/drawn/`, one SVG per character. Their tile's tint follows the CSS variable `--c` when the SVG is inlined, and falls back to a built-in colour otherwise.
 
 ## Skills
